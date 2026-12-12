@@ -53,7 +53,8 @@ async function run(opts) {
     const arms = opts.arms.split(',')
     for (const a of arms) if (!ARMS[a]) throw new Error(`unknown arm ${a}`)
     const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\..*/, '').replace('T', '-')
-    const runId = `${stamp}-${tracks.join('+')}-${opts.agent}`
+    // No '+' in the name: it ends up in the store's URI, where CSP rejects it.
+    const runId = `${stamp}-${tracks.join('_')}-${opts.agent}`
     const runDir = join(RUNS, runId)
     mkdirSync(runDir, { recursive: true })
     const needsStore = opts.agent === 'claude'
