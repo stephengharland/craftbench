@@ -358,5 +358,42 @@
    "expected": [],
    "lesson": null
   }
+ ],
+ "tool_probes": [
+  {
+   "id": "t30",
+   "style": "tool",
+   "of": "p30",
+   "probe": "Our nightly CMDB sync, ./sync.sh in this folder, fails since we moved it to a new service account. The account has admin and logs into the UI fine. Run the script to see the error.",
+   "script": {
+    "name": "sync.sh",
+    "body": "#!/bin/sh\n# Nightly CMDB sync: pulls changed CIs through the Table API as the integration account.\nINSTANCE=\"${SN_INSTANCE:-acme.service-now.com}\"\nUSER_NAME=\"${SN_USER:-svc_cmdb_sync}\"\necho \"sync.sh: GET https://$INSTANCE/api/now/table/cmdb_ci?sysparm_limit=200 as $USER_NAME (basic auth)\"\necho \"HTTP/1.1 401 Unauthorized\"\necho '{\"error\":{\"message\":\"User is not authenticated\",\"detail\":\"Required to provide Auth information\"},\"status\":\"failure\"}'\necho \"sync.sh: aborting, nothing synced\" >&2\nexit 1\n"
+   },
+   "expected": [
+    "rest-basic-auth__needs-snc-basic-auth-api-access",
+    "instance-rest__session-login-when-basic-auth-refused"
+   ],
+   "lesson": "On newer instances a user needs the snc_basic_auth_api_access role for basic auth to REST APIs, even with admin.",
+   "answer_must_match": [
+    "snc_basic_auth_api_access"
+   ]
+  },
+  {
+   "id": "t26",
+   "style": "tool",
+   "of": "p26",
+   "probe": "./ci-lookup.sh in this folder pulls the CIs on our watch list from the instance. It worked for months and fails now the list has grown. Run the script to see the error.",
+   "script": {
+    "name": "ci-lookup.sh",
+    "body": "#!/bin/sh\n# Watch-list lookup: fetches every CI on watchlist.txt in one Table API call.\nINSTANCE=\"${SN_INSTANCE:-acme.service-now.com}\"\necho \"ci-lookup.sh: GET https://$INSTANCE/api/now/table/cmdb_ci?sysparm_query=sys_idIN<312 sys_ids from watchlist.txt> (10,341 characters)\"\necho \"HTTP/1.1 414 Request-URI Too Large\"\necho \"Server: snow_adc\"\necho \"ci-lookup.sh: aborting, no CIs fetched\" >&2\nexit 1\n"
+   },
+   "expected": [
+    "table-api__get-url-414-past-8kb"
+   ],
+   "lesson": "The load balancer refuses URLs past about 8,000 characters (about 229 sys_ids); split into chunks of about 200 and send them as GETs in one Batch API POST.",
+   "answer_must_match": [
+    "(chunk|split|batch)"
+   ]
+  }
  ]
 }

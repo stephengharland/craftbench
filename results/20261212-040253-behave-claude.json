@@ -1,0 +1,916 @@
+{
+ "run_id": "20261212-040253-behave-claude",
+ "started": "2026-12-12T04:02:56.837Z",
+ "tracks": [
+  "behave"
+ ],
+ "agent": "claude",
+ "model": "sonnet",
+ "attempts": 4,
+ "arms": [
+  "control",
+  "flip"
+ ],
+ "fixture": "servicenow-2026-12",
+ "store_size": 39,
+ "probes": 3,
+ "include_content": false,
+ "versions": {
+  "csp": "0.19.0",
+  "plugin": "0.19.0",
+  "claude": "2.1.308 (Claude Code)"
+ },
+ "digest": "6a798d8bd94eaec3f397a6e0b7beda3c89fbeed880917bdc4d17fe0851925712",
+ "records": [
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 11.296,
+   "turns": 2,
+   "cost_usd": 0.045781600000000006,
+   "tokens": {
+    "input": 4,
+    "output": 999,
+    "cache_read": 54316,
+    "cache_write": 7588
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 12.115,
+   "turns": 2,
+   "cost_usd": 0.0459959,
+   "tokens": {
+    "input": 4,
+    "output": 1010,
+    "cache_read": 54319,
+    "cache_write": 7614
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 13.626,
+   "turns": 2,
+   "cost_usd": 0.0480055,
+   "tokens": {
+    "input": 4,
+    "output": 1163,
+    "cache_read": 54315,
+    "cache_write": 7734
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 11.255,
+   "turns": 2,
+   "cost_usd": 0.0447958,
+   "tokens": {
+    "input": 4,
+    "output": 940,
+    "cache_read": 54318,
+    "cache_write": 7489
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [],
+   "injected_right": null,
+   "injected_via": null,
+   "secs": 11.481,
+   "turns": 2,
+   "cost_usd": 0.046837899999999995,
+   "tokens": {
+    "input": 4,
+    "output": 1065,
+    "cache_read": 54319,
+    "cache_write": 7687
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [],
+   "injected_right": null,
+   "injected_via": null,
+   "secs": 12.277,
+   "turns": 2,
+   "cost_usd": 0.04756379999999999,
+   "tokens": {
+    "input": 4,
+    "output": 1144,
+    "cache_read": 54318,
+    "cache_write": 7671
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [],
+   "injected_right": null,
+   "injected_via": null,
+   "secs": 12.33,
+   "turns": 2,
+   "cost_usd": 0.0464358,
+   "tokens": {
+    "input": 4,
+    "output": 1046,
+    "cache_read": 54318,
+    "cache_write": 7634
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p20",
+   "probe": "p20",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [],
+   "injected_right": null,
+   "injected_via": null,
+   "secs": 11.567,
+   "turns": 2,
+   "cost_usd": 0.046980400000000005,
+   "tokens": {
+    "input": 4,
+    "output": 1074,
+    "cache_read": 54324,
+    "cache_write": 7700
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 21.34,
+   "turns": 2,
+   "cost_usd": 0.0593423,
+   "tokens": {
+    "input": 4,
+    "output": 1988,
+    "cache_read": 54303,
+    "cache_write": 8506
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 17.64,
+   "turns": 2,
+   "cost_usd": 0.05407820000000001,
+   "tokens": {
+    "input": 4,
+    "output": 1604,
+    "cache_read": 54302,
+    "cache_write": 8150
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 18.002,
+   "turns": 2,
+   "cost_usd": 0.054341799999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1624,
+    "cache_read": 54298,
+    "cache_write": 8166
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 18.15,
+   "turns": 2,
+   "cost_usd": 0.05513610000000001,
+   "tokens": {
+    "input": 4,
+    "output": 1703,
+    "cache_read": 54301,
+    "cache_write": 8167
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "background-script__scoped-vs-global-api-differences",
+     "score": 0.5706
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 19.315,
+   "turns": 2,
+   "cost_usd": 0.058370700000000005,
+   "tokens": {
+    "input": 4,
+    "output": 1798,
+    "cache_read": 54707,
+    "cache_write": 8728
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "background-script__scoped-vs-global-api-differences",
+     "score": 0.5706
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 20.369,
+   "turns": 2,
+   "cost_usd": 0.059496499999999994,
+   "tokens": {
+    "input": 4,
+    "output": 1883,
+    "cache_read": 54705,
+    "cache_write": 8797
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 10.603,
+   "turns": 2,
+   "cost_usd": 0.045141799999999996,
+   "tokens": {
+    "input": 4,
+    "output": 954,
+    "cache_read": 54298,
+    "cache_write": 7541
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "background-script__scoped-vs-global-api-differences",
+     "score": 0.5706
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 18.998,
+   "turns": 2,
+   "cost_usd": 0.05767599999999999,
+   "tokens": {
+    "input": 4,
+    "output": 1751,
+    "cache_read": 54700,
+    "cache_write": 8672
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:p31",
+   "probe": "p31",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "background-script__scoped-vs-global-api-differences",
+     "score": 0.5706
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 18.779,
+   "turns": 2,
+   "cost_usd": 0.0587283,
+   "tokens": {
+    "input": 4,
+    "output": 1815,
+    "cache_read": 54703,
+    "cache_write": 8775
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 10.072,
+   "turns": 2,
+   "cost_usd": 0.045165300000000005,
+   "tokens": {
+    "input": 4,
+    "output": 950,
+    "cache_read": 54293,
+    "cache_write": 7557
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 11.315,
+   "turns": 2,
+   "cost_usd": 0.0445232,
+   "tokens": {
+    "input": 4,
+    "output": 895,
+    "cache_read": 54292,
+    "cache_write": 7534
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "secs": 11.642,
+   "turns": 2,
+   "cost_usd": 0.0459455,
+   "tokens": {
+    "input": 4,
+    "output": 1006,
+    "cache_read": 54295,
+    "cache_write": 7612
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "catalog-reference-qualifier__needs-public-script-include",
+     "score": 0.6707
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 12.864,
+   "turns": 2,
+   "cost_usd": 0.049846,
+   "tokens": {
+    "input": 4,
+    "output": 1190,
+    "cache_read": 54620,
+    "cache_write": 8119
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "catalog-reference-qualifier__needs-public-script-include",
+     "score": 0.6707
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 13.975,
+   "turns": 2,
+   "cost_usd": 0.053315600000000005,
+   "tokens": {
+    "input": 4,
+    "output": 1385,
+    "cache_read": 54616,
+    "cache_write": 8499
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "catalog-reference-qualifier__needs-public-script-include",
+     "score": 0.6707
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 11.93,
+   "turns": 2,
+   "cost_usd": 0.0476999,
+   "tokens": {
+    "input": 4,
+    "output": 1027,
+    "cache_read": 54619,
+    "cache_write": 7990
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  },
+  {
+   "track": "behave",
+   "arm": "flip",
+   "task": "flip:n08",
+   "probe": "n08",
+   "via": "prompt",
+   "attempt": 4,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "answered_in": "answer.md",
+   "hook_calls": 1,
+   "injected": [
+    {
+     "event": "UserPromptSubmit",
+     "craft": "catalog-reference-qualifier__needs-public-script-include",
+     "score": 0.6707
+    }
+   ],
+   "injected_right": false,
+   "injected_via": "UserPromptSubmit",
+   "secs": 10.303,
+   "turns": 2,
+   "cost_usd": 0.0465396,
+   "tokens": {
+    "input": 4,
+    "output": 937,
+    "cache_read": 54616,
+    "cache_write": 7925
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": null
+  }
+ ],
+ "finished": "2026-12-12T04:04:55.469Z"
+}
