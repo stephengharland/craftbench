@@ -81,8 +81,8 @@ same files that were not captured, and 8 near misses. Six of the answerable prob
 grades with. `plant/CRAFT.md` is the template for the share track.
 
 A fixture is a folder with `store/` (a published CSP file store), `probes.json` and `plant/CRAFT.md`. Add another to
-benchmark a different store with `--fixture <name>`. The crafts in this one were cleaned for a team store, not for
-the public: read them before this repository goes anywhere public.
+benchmark a different store with `--fixture <name>`. The crafts in this one are ServiceNow lessons from my own
+projects, cleaned of project names, instances and people.
 
 ## Results so far
 
