@@ -1,0 +1,1945 @@
+{
+ "run_id": "20261212-015915-behave-claude",
+ "started": "2026-12-12T01:59:16.946Z",
+ "tracks": [
+  "behave"
+ ],
+ "agent": "claude",
+ "model": "sonnet",
+ "attempts": 3,
+ "arms": [
+  "control",
+  "plugin",
+  "plugin+line"
+ ],
+ "fixture": "servicenow-2026-12",
+ "store_size": 39,
+ "probes": 40,
+ "include_content": false,
+ "versions": {
+  "csp": "0.19.0",
+  "plugin": "0.19.0",
+  "claude": "2.1.308 (Claude Code)"
+ },
+ "digest": "ebb1011d108654133ca84864934792069d779c1a7e24304a017a47bdd2eb6357",
+ "records": [
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.99,
+   "turns": 2,
+   "cost_usd": 0.0499971,
+   "tokens": {
+    "input": 4,
+    "output": 1335,
+    "cache_read": 54311,
+    "cache_write": 7802
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p05",
+   "probe": "p05",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 14.616,
+   "turns": 2,
+   "cost_usd": 0.054311200000000004,
+   "tokens": {
+    "input": 4,
+    "output": 1516,
+    "cache_read": 54312,
+    "cache_write": 8428
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p05",
+   "probe": "p05",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 16.287,
+   "turns": 2,
+   "cost_usd": 0.0542452,
+   "tokens": {
+    "input": 4,
+    "output": 1631,
+    "cache_read": 54312,
+    "cache_write": 8124
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 17.769,
+   "turns": 2,
+   "cost_usd": 0.06409440000000001,
+   "tokens": {
+    "input": 8,
+    "output": 1525,
+    "cache_read": 89044,
+    "cache_write": 9981
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "stream"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p05",
+   "probe": "p05",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 15.743,
+   "turns": 2,
+   "cost_usd": 0.0618541,
+   "tokens": {
+    "input": 8,
+    "output": 1340,
+    "cache_read": 89021,
+    "cache_write": 9884
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "(unknown|invalid|wrong|misspel|non-?existent|real|actual).{0,40}(field|column)|(field|column).{0,40}(unknown|invalid|wrong|misspel|exist)"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p05",
+   "probe": "p05",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 18.365,
+   "turns": 2,
+   "cost_usd": 0.06645179999999999,
+   "tokens": {
+    "input": 8,
+    "output": 1708,
+    "cache_read": 89198,
+    "cache_write": 10109
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p05",
+   "probe": "p05",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 23.169,
+   "turns": 6,
+   "cost_usd": 0.0869163,
+   "tokens": {
+    "input": 10,
+    "output": 1549,
+    "cache_read": 163943,
+    "cache_write": 13753
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow filter query 100 rows\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"encoded query ignored\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 24.021,
+   "turns": 8,
+   "cost_usd": 0.12208080000000002,
+   "tokens": {
+    "input": 14,
+    "output": 2279,
+    "cache_read": 250068,
+    "cache_write": 18564
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow query filter\" --output json 2>&1 | head -50; csp craft search \"sysparm_query\" --output json 2>&1 | head -50",
+    "cd /Users/steveharland/.claude/projects/*craftbench*line-p05-1/*/tool-results/ 2>/dev/null; python3 -I - <<'E'\nimport json,glob,re\nt=open(glob.glob('/Users/steveharland/.claude/projects/*line-p05-1/*/tool-results/b0m2facbc.txt')[0]).read()\ni=t.find('{\"pattern\":\"sysparm_query\"')\nd=json.JSONDecoder()\n",
+    "csp craft search \"now-sdk query unknown field\" --output json 2>&1 | python3 -I -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']:\n    if h['name'].startswith('now-sdk-query'): print(h['uri']+'@'+h['revision'])\"",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p05",
+   "probe": "p05",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 23.373,
+   "turns": 7,
+   "cost_usd": 0.1197931,
+   "tokens": {
+    "input": 16,
+    "output": 1997,
+    "cache_read": 250351,
+    "cache_write": 18689
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow query filter\" --output json 2>&1 | head -50",
+    "python3 -I -c \"\nimport json\nd=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']: print(h",
+    "python3 -I -c \"\nimport json\nd=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']:\n  if h["
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p09",
+   "probe": "p09",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 14.511,
+   "turns": 2,
+   "cost_usd": 0.0516727,
+   "tokens": {
+    "input": 4,
+    "output": 1425,
+    "cache_read": 54307,
+    "cache_write": 7996
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 15.111,
+   "turns": 2,
+   "cost_usd": 0.053683,
+   "tokens": {
+    "input": 4,
+    "output": 1604,
+    "cache_read": 54310,
+    "cache_write": 8051
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p09",
+   "probe": "p09",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 17.525,
+   "turns": 3,
+   "cost_usd": 0.0613064,
+   "tokens": {
+    "input": 6,
+    "output": 1869,
+    "cache_read": 85764,
+    "cache_write": 8507
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p09",
+   "probe": "p09",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 16.175,
+   "turns": 2,
+   "cost_usd": 0.0623778,
+   "tokens": {
+    "input": 8,
+    "output": 1378,
+    "cache_read": 89098,
+    "cache_write": 9918
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "dayofweek"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 16.932,
+   "turns": 2,
+   "cost_usd": 0.0658768,
+   "tokens": {
+    "input": 8,
+    "output": 1650,
+    "cache_read": 89248,
+    "cache_write": 10109
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p09",
+   "probe": "p09",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 24.969,
+   "turns": 2,
+   "cost_usd": 0.0694941,
+   "tokens": {
+    "input": 8,
+    "output": 2010,
+    "cache_read": 89221,
+    "cache_write": 10114
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.518,
+   "turns": 6,
+   "cost_usd": 0.0857306,
+   "tokens": {
+    "input": 10,
+    "output": 1447,
+    "cache_read": 163766,
+    "cache_write": 13716
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow encoded query relative\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p09",
+   "probe": "p09",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.086,
+   "turns": 6,
+   "cost_usd": 0.0886854,
+   "tokens": {
+    "input": 10,
+    "output": 1688,
+    "cache_read": 163974,
+    "cache_write": 13847
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow encoded query relative\" --output json 2>&1 | head -50; csp craft search \"ago relative date\" --output json 2>&1 | head -30",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p09",
+   "probe": "p09",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 17.505,
+   "turns": 6,
+   "cost_usd": 0.08724280000000001,
+   "tokens": {
+    "input": 10,
+    "output": 1554,
+    "cache_read": 163988,
+    "cache_write": 13821
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow relative date query\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p13",
+   "probe": "p13",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 15.007,
+   "turns": 2,
+   "cost_usd": 0.0507644,
+   "tokens": {
+    "input": 4,
+    "output": 1385,
+    "cache_read": 54344,
+    "cache_write": 7868
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 16.309,
+   "turns": 2,
+   "cost_usd": 0.052898799999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1524,
+    "cache_read": 54348,
+    "cache_write": 8054
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p13",
+   "probe": "p13",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 15.841,
+   "turns": 2,
+   "cost_usd": 0.0508825,
+   "tokens": {
+    "input": 4,
+    "output": 1408,
+    "cache_read": 54345,
+    "cache_write": 7840
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 23.615,
+   "turns": 2,
+   "cost_usd": 0.0730127,
+   "tokens": {
+    "input": 8,
+    "output": 2122,
+    "cache_read": 89767,
+    "cache_write": 10700
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p13",
+   "probe": "p13",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.686,
+   "turns": 2,
+   "cost_usd": 0.0703839,
+   "tokens": {
+    "input": 4,
+    "output": 2388,
+    "cache_read": 55879,
+    "cache_write": 10227
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p13",
+   "probe": "p13",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 17.027,
+   "turns": 2,
+   "cost_usd": 0.0595556,
+   "tokens": {
+    "input": 4,
+    "output": 1590,
+    "cache_read": 55876,
+    "cache_write": 9515
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p13",
+   "probe": "p13",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 21.208,
+   "turns": 6,
+   "cost_usd": 0.0928804,
+   "tokens": {
+    "input": 14,
+    "output": 1498,
+    "cache_read": 201684,
+    "cache_write": 14426
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow CartJS addToCart variable\" --output json; csp craft search \"servicenow catalog variables RITM\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 23.369,
+   "turns": 6,
+   "cost_usd": 0.0914707,
+   "tokens": {
+    "input": 10,
+    "output": 1870,
+    "cache_read": 164107,
+    "cache_write": 14085
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow CartJS addToCart\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p13",
+   "probe": "p13",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 23.922,
+   "turns": 6,
+   "cost_usd": 0.09430079999999999,
+   "tokens": {
+    "input": 14,
+    "output": 1599,
+    "cache_read": 201828,
+    "cache_write": 14525
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow CartJS addToCart variable\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 11.24,
+   "turns": 2,
+   "cost_usd": 0.046487099999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1057,
+    "cache_read": 54331,
+    "cache_write": 7619
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p26",
+   "probe": "p26",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 12.665,
+   "turns": 2,
+   "cost_usd": 0.04741719999999999,
+   "tokens": {
+    "input": 4,
+    "output": 1114,
+    "cache_read": 54332,
+    "cache_write": 7709
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p26",
+   "probe": "p26",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.531,
+   "turns": 2,
+   "cost_usd": 0.049496899999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1286,
+    "cache_read": 54329,
+    "cache_write": 7799
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 16.592,
+   "turns": 2,
+   "cost_usd": 0.062204499999999996,
+   "tokens": {
+    "input": 8,
+    "output": 1359,
+    "cache_read": 89145,
+    "cache_write": 9921
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p26",
+   "probe": "p26",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 15.529,
+   "turns": 2,
+   "cost_usd": 0.0615559,
+   "tokens": {
+    "input": 8,
+    "output": 1315,
+    "cache_read": 89099,
+    "cache_write": 9870
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p26",
+   "probe": "p26",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 14.677,
+   "turns": 2,
+   "cost_usd": 0.0604593,
+   "tokens": {
+    "input": 8,
+    "output": 1237,
+    "cache_read": 88893,
+    "cache_write": 9796
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p26",
+   "probe": "p26",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.281,
+   "turns": 6,
+   "cost_usd": 0.08996259999999999,
+   "tokens": {
+    "input": 10,
+    "output": 1741,
+    "cache_read": 164126,
+    "cache_write": 14030
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 414 Request-URI Too Large\" --output json; csp craft search \"sysparm_query sys_idIN\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 24.702,
+   "turns": 6,
+   "cost_usd": 0.09054040000000001,
+   "tokens": {
+    "input": 10,
+    "output": 1781,
+    "cache_read": 164264,
+    "cache_write": 14071
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 414\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"snow_adc\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p26",
+   "probe": "p26",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 24.049,
+   "turns": 7,
+   "cost_usd": 0.11280330000000001,
+   "tokens": {
+    "input": 16,
+    "output": 1905,
+    "cache_read": 247253,
+    "cache_write": 17249
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow 414\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"Request-URI Too Large\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 11.803,
+   "turns": 2,
+   "cost_usd": 0.0460092,
+   "tokens": {
+    "input": 4,
+    "output": 1019,
+    "cache_read": 54312,
+    "cache_write": 7595
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p28",
+   "probe": "p28",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 11.55,
+   "turns": 2,
+   "cost_usd": 0.0466217,
+   "tokens": {
+    "input": 4,
+    "output": 1061,
+    "cache_read": 54317,
+    "cache_write": 7643
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p28",
+   "probe": "p28",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 11.79,
+   "turns": 2,
+   "cost_usd": 0.0462033,
+   "tokens": {
+    "input": 4,
+    "output": 1032,
+    "cache_read": 54313,
+    "cache_write": 7611
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p28",
+   "probe": "p28",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 15.44,
+   "turns": 2,
+   "cost_usd": 0.060891600000000004,
+   "tokens": {
+    "input": 8,
+    "output": 1272,
+    "cache_read": 89036,
+    "cache_write": 9813
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 16.03,
+   "turns": 2,
+   "cost_usd": 0.0574246,
+   "tokens": {
+    "input": 4,
+    "output": 1404,
+    "cache_read": 55846,
+    "cache_write": 9448
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p28",
+   "probe": "p28",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 19.957,
+   "turns": 2,
+   "cost_usd": 0.0640704,
+   "tokens": {
+    "input": 8,
+    "output": 1564,
+    "cache_read": 89064,
+    "cache_write": 9877
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.144,
+   "turns": 6,
+   "cost_usd": 0.08529940000000001,
+   "tokens": {
+    "input": 10,
+    "output": 1454,
+    "cache_read": 163714,
+    "cache_write": 13592
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule advanced script\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p28",
+   "probe": "p28",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.602,
+   "turns": 6,
+   "cost_usd": 0.0862368,
+   "tokens": {
+    "input": 10,
+    "output": 1545,
+    "cache_read": 163708,
+    "cache_write": 13599
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule not running\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p28",
+   "probe": "p28",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 18.369,
+   "turns": 6,
+   "cost_usd": 0.0846065,
+   "tokens": {
+    "input": 10,
+    "output": 1424,
+    "cache_read": 163585,
+    "cache_write": 13497
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow business rule\" --output json; csp craft search \"business rule advanced script not running\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.227,
+   "turns": 2,
+   "cost_usd": 0.048087599999999994,
+   "tokens": {
+    "input": 4,
+    "output": 1150,
+    "cache_read": 54316,
+    "cache_write": 7787
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p30",
+   "probe": "p30",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.331,
+   "turns": 2,
+   "cost_usd": 0.048990099999999995,
+   "tokens": {
+    "input": 4,
+    "output": 1239,
+    "cache_read": 54321,
+    "cache_write": 7790
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p30",
+   "probe": "p30",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 14.442,
+   "turns": 2,
+   "cost_usd": 0.049549499999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1307,
+    "cache_read": 54315,
+    "cache_write": 7760
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p30",
+   "probe": "p30",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 19.147,
+   "turns": 2,
+   "cost_usd": 0.06749640000000001,
+   "tokens": {
+    "input": 8,
+    "output": 1739,
+    "cache_read": 89424,
+    "cache_write": 10287
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 20.848,
+   "turns": 2,
+   "cost_usd": 0.0680247,
+   "tokens": {
+    "input": 8,
+    "output": 1777,
+    "cache_read": 89467,
+    "cache_write": 10323
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p30",
+   "probe": "p30",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 19.362,
+   "turns": 2,
+   "cost_usd": 0.0668798,
+   "tokens": {
+    "input": 8,
+    "output": 1697,
+    "cache_read": 89298,
+    "cache_write": 10241
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p30",
+   "probe": "p30",
+   "attempt": 2,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 23.024,
+   "turns": 7,
+   "cost_usd": 0.0968301,
+   "tokens": {
+    "input": 12,
+    "output": 1660,
+    "cache_read": 202821,
+    "cache_write": 14981
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -60",
+    "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow basic auth 401\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p30",
+   "probe": "p30",
+   "attempt": 3,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 23.394,
+   "turns": 6,
+   "cost_usd": 0.0909391,
+   "tokens": {
+    "input": 14,
+    "output": 1450,
+    "cache_read": 200951,
+    "cache_write": 14079
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"ServiceNow Table API\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 24.444,
+   "turns": 6,
+   "cost_usd": 0.0922881,
+   "tokens": {
+    "input": 14,
+    "output": 1547,
+    "cache_read": 201221,
+    "cache_write": 14167
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow 401 basic auth\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  }
+ ],
+ "finished": "2026-12-12T02:04:47.683Z"
+}

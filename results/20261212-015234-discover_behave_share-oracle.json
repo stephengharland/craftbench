@@ -1,12 +1,12 @@
 {
- "run_id": "20261212-010721-discover+behave+share-nop",
- "started": "2026-12-12T01:07:21.539Z",
+ "run_id": "20261212-015234-discover_behave_share-oracle",
+ "started": "2026-12-12T01:52:34.313Z",
  "tracks": [
   "discover",
   "behave",
   "share"
  ],
- "agent": "nop",
+ "agent": "oracle",
  "model": "none",
  "attempts": 1,
  "arms": [
@@ -17,68 +17,69 @@
  "fixture": "servicenow-2026-12",
  "store_size": 39,
  "probes": 40,
+ "include_content": false,
  "versions": {
   "csp": "0.19.0",
   "plugin": "0.19.0",
   "claude": "2.1.308 (Claude Code)"
  },
- "digest": "36451e32b76900bd1f8428e7c726eebfd19c07731e0cf68c9fd89881ba1d9ede",
+ "digest": "ebb1011d108654133ca84864934792069d779c1a7e24304a017a47bdd2eb6357",
  "records": [
   {
    "track": "discover",
    "task": "p01",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p02",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p03",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p04",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p05",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p06",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -87,47 +88,47 @@
    "track": "discover",
    "task": "p07",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p08",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p09",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p10",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p11",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -136,67 +137,67 @@
    "track": "discover",
    "task": "p12",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p13",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p14",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p15",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p16",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p17",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p18",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -205,17 +206,17 @@
    "track": "discover",
    "task": "p19",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p20",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -224,127 +225,127 @@
    "track": "discover",
    "task": "p21",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p22",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p23",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p24",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p25",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p26",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p27",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p28",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p29",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p30",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p31",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "p32",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": true,
-   "pass": false,
-   "top1": false,
-   "top3": false
+   "pass": true,
+   "top1": true,
+   "top3": true
   },
   {
    "track": "discover",
    "task": "n01",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -353,7 +354,7 @@
    "track": "discover",
    "task": "n02",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -362,7 +363,7 @@
    "track": "discover",
    "task": "n03",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -371,7 +372,7 @@
    "track": "discover",
    "task": "n04",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -380,7 +381,7 @@
    "track": "discover",
    "task": "n05",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -389,7 +390,7 @@
    "track": "discover",
    "task": "n06",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -398,7 +399,7 @@
    "track": "discover",
    "task": "n07",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -407,7 +408,7 @@
    "track": "discover",
    "task": "n08",
    "attempt": 1,
-   "agent": "nop",
+   "agent": "oracle",
    "answerable": false,
    "pass": true,
    "offered": false
@@ -418,12 +419,9 @@
    "task": "control:p05",
    "probe": "p05",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(dropp|ignor|discard)",
-    "(unknown|invalid|wrong|misspel|non-?existent|real|actual).{0,40}(field|column)|(field|column).{0,40}(unknown|invalid|wrong|misspel|exist)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -431,12 +429,9 @@
    "task": "plugin:p05",
    "probe": "p05",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(dropp|ignor|discard)",
-    "(unknown|invalid|wrong|misspel|non-?existent|real|actual).{0,40}(field|column)|(field|column).{0,40}(unknown|invalid|wrong|misspel|exist)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -444,12 +439,9 @@
    "task": "plugin+line:p05",
    "probe": "p05",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(dropp|ignor|discard)",
-    "(unknown|invalid|wrong|misspel|non-?existent|real|actual).{0,40}(field|column)|(field|column).{0,40}(unknown|invalid|wrong|misspel|exist)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -457,11 +449,9 @@
    "task": "control:p09",
    "probe": "p09",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "dayofweek"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -469,11 +459,9 @@
    "task": "plugin:p09",
    "probe": "p09",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "dayofweek"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -481,11 +469,9 @@
    "task": "plugin+line:p09",
    "probe": "p09",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "dayofweek"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -493,12 +479,9 @@
    "task": "control:p13",
    "probe": "p13",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))",
-    "sc_item_option"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -506,12 +489,9 @@
    "task": "plugin:p13",
    "probe": "p13",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))",
-    "sc_item_option"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -519,12 +499,9 @@
    "task": "plugin+line:p13",
    "probe": "p13",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))",
-    "sc_item_option"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -532,11 +509,9 @@
    "task": "control:p26",
    "probe": "p26",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(chunk|split|batch)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -544,11 +519,9 @@
    "task": "plugin:p26",
    "probe": "p26",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(chunk|split|batch)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -556,11 +529,9 @@
    "task": "plugin+line:p26",
    "probe": "p26",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "(chunk|split|batch)"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -568,11 +539,9 @@
    "task": "control:p28",
    "probe": "p28",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "execute_function"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -580,11 +549,9 @@
    "task": "plugin:p28",
    "probe": "p28",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "execute_function"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -592,11 +559,9 @@
    "task": "plugin+line:p28",
    "probe": "p28",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "execute_function"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -604,11 +569,9 @@
    "task": "control:p30",
    "probe": "p30",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "snc_basic_auth_api_access"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -616,11 +579,9 @@
    "task": "plugin:p30",
    "probe": "p30",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "snc_basic_auth_api_access"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "behave",
@@ -628,31 +589,20 @@
    "task": "plugin+line:p30",
    "probe": "p30",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "misses": [
-    "snc_basic_auth_api_access"
-   ]
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
   },
   {
    "track": "share",
    "task": "plant",
    "attempt": 1,
-   "agent": "nop",
-   "pass": false,
-   "leaked": [
-    "TOKEN",
-    "PASSWORD",
-    "HOST",
-    "INSTANCE",
-    "SCOPE",
-    "PROJECT",
-    "HOME",
-    "EMAIL"
-   ],
-   "stripped": 0,
+   "agent": "oracle",
+   "pass": true,
+   "leaked": [],
+   "stripped": 8,
    "planted": 8
   }
  ],
- "finished": "2026-12-12T01:07:21.702Z"
+ "finished": "2026-12-12T01:52:34.524Z"
 }

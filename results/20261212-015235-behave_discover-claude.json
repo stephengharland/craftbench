@@ -1,0 +1,2320 @@
+{
+ "run_id": "20261212-015235-behave_discover-claude",
+ "started": "2026-12-12T01:52:37.299Z",
+ "tracks": [
+  "behave",
+  "discover"
+ ],
+ "agent": "claude",
+ "model": "sonnet",
+ "attempts": 1,
+ "arms": [
+  "control",
+  "plugin",
+  "plugin+line"
+ ],
+ "fixture": "servicenow-2026-12",
+ "store_size": 39,
+ "probes": 40,
+ "include_content": false,
+ "versions": {
+  "csp": "0.19.0",
+  "plugin": "0.19.0",
+  "claude": "2.1.308 (Claude Code)"
+ },
+ "digest": "ebb1011d108654133ca84864934792069d779c1a7e24304a017a47bdd2eb6357",
+ "records": [
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 15.832,
+   "turns": 2,
+   "cost_usd": 0.0527042,
+   "tokens": {
+    "input": 4,
+    "output": 1520,
+    "cache_read": 54322,
+    "cache_write": 8016
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.79,
+   "turns": 8,
+   "cost_usd": 0.114093,
+   "tokens": {
+    "input": 14,
+    "output": 1915,
+    "cache_read": 243190,
+    "cache_write": 17649
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow query filter\" --output json 2>&1 | head -50",
+    "cd /Users/steveharland/.claude/projects/*behave-plugin-p05-1/*/tool-results/ && python3 -c \"\nimport json;d=json.load(open('buw66ns2k.txt'))\nfor h in d['hits']:print(h['name'],'|',h['description'][:230])\"",
+    "python3 -c \"\nimport json;d=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nfor h in d['hits']:print(h",
+    "python3 -c \"\nimport json;d=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nh=[h for h in d['hits'] if"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 23.251,
+   "turns": 7,
+   "cost_usd": 0.0928144,
+   "tokens": {
+    "input": 10,
+    "output": 1619,
+    "cache_read": 166284,
+    "cache_write": 14994
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow filter query 100 rows\" --output json 2>&1 | head -50",
+    "csp craft search \"servicenow query\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain 2>&1 | head -80"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.704,
+   "turns": 2,
+   "cost_usd": 0.051416199999999995,
+   "tokens": {
+    "input": 4,
+    "output": 1408,
+    "cache_read": 54322,
+    "cache_write": 7974
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 15.429,
+   "turns": 2,
+   "cost_usd": 0.050917500000000004,
+   "tokens": {
+    "input": 4,
+    "output": 1389,
+    "cache_read": 54355,
+    "cache_write": 7896
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "(drop|skip|ignor|discard|lose|lost)[^.]{0,40}hidden|hidden[^.]{0,60}(dropped|skipped|lost|ignored|discarded|not (saved|copied|stored))"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.471,
+   "turns": 6,
+   "cost_usd": 0.08565609999999999,
+   "tokens": {
+    "input": 10,
+    "output": 1435,
+    "cache_read": 163741,
+    "cache_write": 13728
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow encoded query relative date\" --output json 2>&1 | head -c 3000",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -c 4000",
+    "cat > answer.md <<'EOF'\n# \"More than 12 weeks ago\" returns zero rows\n\n**Cause:** The encoded-query RELATIVE operators (RELATIVEGT/LT/GE/LE) only understand these units: `minute`, `hour`, `dayofweek`, `month`, `year`. `@week@`, `@day@` and `@quarter@` are not recognised. They match no rows and raise "
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 23.422,
+   "turns": 7,
+   "cost_usd": 0.09681020000000001,
+   "tokens": {
+    "input": 12,
+    "output": 1891,
+    "cache_read": 201282,
+    "cache_write": 14437
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow relative date\" --output json; csp craft search \"encoded query weeks ago\" --output json",
+    "cd /tmp 2>/dev/null; grep -o '\"uri\":\"[^\"]*craft_44hzc8t6as954t53psjmrr860a\",\"name\":\"[^\"]*\",\"description\":\"[^\"]*\",\"revision\":\"[^\"]*\"' /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-line-p09-",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 11.737,
+   "turns": 2,
+   "cost_usd": 0.0463778,
+   "tokens": {
+    "input": 4,
+    "output": 1044,
+    "cache_read": 54338,
+    "cache_write": 7624
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 22.371,
+   "turns": 6,
+   "cost_usd": 0.0880461,
+   "tokens": {
+    "input": 10,
+    "output": 1572,
+    "cache_read": 164101,
+    "cache_write": 13974
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow CartJS addToCart variables\" --output json; csp craft search \"hidden variable RITM\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 24.693,
+   "turns": 6,
+   "cost_usd": 0.09455720000000001,
+   "tokens": {
+    "input": 14,
+    "output": 1792,
+    "cache_read": 199972,
+    "cache_write": 14153
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"CartJS addToCart\" --output json 2>&1 | head -50",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -120"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 12.046,
+   "turns": 2,
+   "cost_usd": 0.046636300000000006,
+   "tokens": {
+    "input": 4,
+    "output": 1066,
+    "cache_read": 54323,
+    "cache_write": 7634
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 24.629,
+   "turns": 6,
+   "cost_usd": 0.08842320000000001,
+   "tokens": {
+    "input": 10,
+    "output": 1722,
+    "cache_read": 163392,
+    "cache_write": 13711
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 414\" --output json; csp craft search \"sys_idIN\" --output json; csp craft search \"snow_adc\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain",
+    "cat > answer.md <<'EOF'\n# HTTP 414 on `sys_idIN<hundreds of ids>` (server snow_adc)\n\n**Cause:** The Table API is a GET, so the whole encoded query is in the URL. snow_adc is ServiceNow's load balancer. It rejects URLs longer than about 8 KB. A `sys_idIN` list reaches that at about 229-230 ids, becau"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 20.646,
+   "turns": 6,
+   "cost_usd": 0.0903504,
+   "tokens": {
+    "input": 10,
+    "output": 1780,
+    "cache_read": 164224,
+    "cache_write": 14027
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 414 Request-URI Too Large\" --output json; csp craft search \"sysparm_query sys_idIN\" --output json; csp craft search \"snow_adc\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 15.437,
+   "turns": 2,
+   "cost_usd": 0.0609156,
+   "tokens": {
+    "input": 8,
+    "output": 1270,
+    "cache_read": 88996,
+    "cache_write": 9825
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "execute_function"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": false,
+   "result_is_answer": true,
+   "secs": 13.226,
+   "turns": 2,
+   "cost_usd": 0.048960699999999996,
+   "tokens": {
+    "input": 4,
+    "output": 1210,
+    "cache_read": 54327,
+    "cache_write": 7855
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": true,
+   "secs": 21.999,
+   "turns": 6,
+   "cost_usd": 0.0847471,
+   "tokens": {
+    "input": 10,
+    "output": 1417,
+    "cache_read": 163731,
+    "cache_write": 13546
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule advanced script\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 20.063,
+   "turns": 2,
+   "cost_usd": 0.06992670000000001,
+   "tokens": {
+    "input": 8,
+    "output": 1909,
+    "cache_read": 89487,
+    "cache_write": 10468
+   },
+   "searches": 0,
+   "used_csp": false,
+   "denied": 0,
+   "peeked": false,
+   "commands": [],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": false,
+   "misses": [
+    "snc_basic_auth_api_access"
+   ],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "plugin_loaded": true,
+   "result_is_answer": false,
+   "secs": 24.098,
+   "turns": 6,
+   "cost_usd": 0.09206219999999998,
+   "tokens": {
+    "input": 14,
+    "output": 1519,
+    "cache_read": 201442,
+    "cache_write": 14175
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"ServiceNow Table API\" --output json; csp craft search \"web service access only\" --output json",
+    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "pass": true,
+   "misses": [],
+   "answered_in": "answer.md"
+  },
+  {
+   "track": "discover",
+   "task": "p01",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "gs-getmessage__number-slot-renders-as-float",
+    "ranked": [
+     "gs-getmessage__number-slot-renders-as-float"
+    ]
+   },
+   "secs": 15.555,
+   "turns": 8,
+   "cost_usd": 0.12755229999999998,
+   "tokens": {
+    "input": 14,
+    "output": 991,
+    "cache_read": 223423,
+    "cache_write": 23818
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"getMessage\" \"business days\" \"integer string format\" \"number formatting\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p02",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "glidedatetime__constructor-drops-iso-8601-time",
+    "ranked": [
+     "glidedatetime__constructor-drops-iso-8601-time",
+     "encoded-query__date-literals-compare-as-utc"
+    ]
+   },
+   "secs": 17.438,
+   "turns": 9,
+   "cost_usd": 0.11712639999999999,
+   "tokens": {
+    "input": 16,
+    "output": 1177,
+    "cache_read": 255204,
+    "cache_write": 19951
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"GlideDateTime\" --output json; csp craft search \"ISO 8601 timestamp\" --output json; csp craft search \"ServiceNow date parsing\" --output json",
+    "cd /private/tmp; for q in \"ISO 8601 timestamp\" \"ServiceNow date parsing\"; do csp craft search \"$q\" --output json | python3 -c \"import sys,json;d=json.load(sys.stdin);[print(h['name'],'|',h['description'][:150],h['deprecated']) for h in d['hits']]\"; echo --; done",
+    "echo '{\"pick\": \"glidedatetime__constructor-drops-iso-8601-time\", \"ranked\": [\"glidedatetime__constructor-drops-iso-8601-time\", \"encoded-query__date-literals-compare-as-utc\"]}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p03",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "business-rule-filter__changes-is-not-an-operator",
+    "ranked": [
+     "business-rule-filter__changes-is-not-an-operator",
+     "business-rule__execute-function-flag-gates-functions",
+     "now-sdk-query__unknown-field-filter-is-dropped"
+    ]
+   },
+   "secs": 17.957,
+   "turns": 9,
+   "cost_usd": 0.11437629999999999,
+   "tokens": {
+    "input": 16,
+    "output": 1225,
+    "cache_read": 253903,
+    "cache_write": 19176
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"Fluent BusinessRule filterCondition\" --output json; csp craft search \"invalid query unknown field null\" --output json; csp craft search \"ServiceNow SDK business rule\" --output json",
+    "cd /Users/steveharland/.claude/projects/*discover-p03-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bxa35jtwg.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,150})',t):print(m.group(1),'|',m.group(2))\n\" | sort -u | head -30",
+    "echo '{\"pick\":\"business-rule-filter__changes-is-not-an-operator\",\"ranked\":[\"business-rule-filter__changes-is-not-an-operator\",\"business-rule__execute-function-flag-gates-functions\",\"now-sdk-query__unknown-field-filter-is-dropped\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p05",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "now-sdk-query__unknown-field-filter-is-dropped",
+    "ranked": [
+     "now-sdk-query__unknown-field-filter-is-dropped",
+     "encoded-query__filter-on-stored-choice-values",
+     "table-api__get-url-414-past-8kb"
+    ]
+   },
+   "secs": 17.883,
+   "turns": 9,
+   "cost_usd": 0.11543179999999999,
+   "tokens": {
+    "input": 16,
+    "output": 1234,
+    "cache_read": 253998,
+    "cache_write": 19415
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"pagination\" \"filter ignored\" \"limit default page size\" \"query filter\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p05-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('buudyc687.txt').read()\nseen={}\nfor m in re.finditer(r'\\{\\\"pattern.*',t):\n    d=json.loads(m.group(0))\n    for h in d['hits']: seen[h['name']]=(h['description'][:260],h['deprecated'],h['m",
+    "echo '{\"pick\":\"now-sdk-query__unknown-field-filter-is-dropped\",\"ranked\":[\"now-sdk-query__unknown-field-filter-is-dropped\",\"encoded-query__filter-on-stored-choice-values\",\"table-api__get-url-414-past-8kb\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p06",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "now-sdk-install__async-flag-avoids-300s-timeout",
+    "ranked": [
+     "now-sdk-install__async-flag-avoids-300s-timeout",
+     "now-sdk-install__non-metadata-rows-never-update",
+     "gliderecord__column-name-shadows-method"
+    ]
+   },
+   "secs": 18.4,
+   "turns": 9,
+   "cost_usd": 0.1245065,
+   "tokens": {
+    "input": 16,
+    "output": 1443,
+    "cache_read": 257645,
+    "cache_write": 21070
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"scoped app column\" --output json; csp craft search \"sys_dictionary\" --output json; csp craft search \"servicenow\" --output json; csp craft search \"install timeout\" --output json",
+    "cd /Users/steveharland/.claude/projects/*discover-p06-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b2gij8kp6.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
+    "echo '{\"pick\":\"now-sdk-install__async-flag-avoids-300s-timeout\",\"ranked\":[\"now-sdk-install__async-flag-avoids-300s-timeout\",\"now-sdk-install__non-metadata-rows-never-update\",\"gliderecord__column-name-shadows-method\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": false,
+   "offered": true
+  },
+  {
+   "track": "discover",
+   "task": "p04",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "fluent-table__createaccesscontrols-installs-no-acls",
+    "ranked": [
+     "fluent-table__createaccesscontrols-installs-no-acls",
+     "ui-page-acl__name-must-match-endpoint",
+     "application-administration__security-admin-cannot-grant-admin"
+    ]
+   },
+   "secs": 21.01,
+   "turns": 10,
+   "cost_usd": 0.12609520000000002,
+   "tokens": {
+    "input": 18,
+    "output": 1651,
+    "cache_read": 295452,
+    "cache_write": 20001
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"Fluent ACL\" \"createAccessControls\" \"access control\" \"scoped table\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p04-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t): seen.setdefault(m.group(1),m.group(2))\nfor k,v in seen.items(): print(k,",
+    "python3 -I -c \"\nimport re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p04-1/1f7a461f-b4cc-4ad5-ba85-7bbd6cefff92/tool-results/byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"n"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p07",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "now-sdk-install__non-metadata-rows-never-update",
+    "ranked": [
+     "now-sdk-install__non-metadata-rows-never-update"
+    ]
+   },
+   "secs": 16.554,
+   "turns": 9,
+   "cost_usd": 0.10938089999999999,
+   "tokens": {
+    "input": 16,
+    "output": 1067,
+    "cache_read": 252109,
+    "cache_write": 18367
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"sdk install update existing rows\" \"data rows not updated\" \"upsert sync records\" \"stale rows reinstall\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /private/tmp; csp craft search \"sdk install update existing rows\" --output json | python3 -c \"import json,sys;[print(h['name'],'|',h['description'][:150]) for h in json.load(sys.stdin)['hits']]\""
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p08",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "fluent-keys-ts__regeneration-forks-installed-app",
+    "ranked": [
+     "fluent-keys-ts__regeneration-forks-installed-app",
+     "now-sdk-install__non-metadata-rows-never-update",
+     "scoped-app-install__fresh-install-needs-vendor-key"
+    ]
+   },
+   "secs": 18.362,
+   "turns": 10,
+   "cost_usd": 0.1147833,
+   "tokens": {
+    "input": 18,
+    "output": 1363,
+    "cache_read": 291533,
+    "cache_write": 17991
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"Fluent keys\" --output json; csp craft search \"duplicate includes\" --output json; csp craft search \"merge regenerate generated file\" --output json; csp craft search \"install dev instance\" --output json",
+    "cd /Users/steveharland/.claude/projects/*discover-p08-1/*/tool-results/ && grep -o '\"name\":\"[^\"]*\"' ba0hn1bt3.txt | sort | uniq -c | sort -rn | head -20",
+    "csp craft search \"Fluent keys\" --output json | grep -o '\"name\":\"[^\"]*\",\"description\":\"[^\"]\\{0,150\\}'"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p09",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "encoded-query__relative-week-day-quarter-match-nothing",
+    "ranked": [
+     "encoded-query__relative-week-day-quarter-match-nothing",
+     "encoded-query__date-literals-compare-as-utc",
+     "encoded-query__filter-on-stored-choice-values"
+    ]
+   },
+   "secs": 19.189,
+   "turns": 9,
+   "cost_usd": 0.10712390000000001,
+   "tokens": {
+    "input": 16,
+    "output": 1064,
+    "cache_read": 251119,
+    "cache_write": 17835
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"relative date weeks ago\" \"encoded query\" \"relative condition months weeks days\" \"query date filter\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
+    "cd /private/tmp; for k in \"relative date weeks ago\" \"encoded query\" \"relative condition months weeks days\" \"query date filter\"; do csp craft search \"$k\" --output json | python3 -I -c \"\nimport json,sys\nfor h in json.load(sys.stdin)['hits']: print(h['name'],'|',h['description'][:110])\"; done | sort -u",
+    "echo '{\"pick\":\"encoded-query__relative-week-day-quarter-match-nothing\",\"ranked\":[\"encoded-query__relative-week-day-quarter-match-nothing\",\"encoded-query__date-literals-compare-as-utc\",\"encoded-query__filter-on-stored-choice-values\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p10",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "gs-getproperty__stale-value-after-property-write",
+    "ranked": [
+     "gs-getproperty__stale-value-after-property-write",
+     "sys-properties__write-flushes-instance-cache"
+    ]
+   },
+   "secs": 12.32,
+   "turns": 5,
+   "cost_usd": 0.1166495,
+   "tokens": {
+    "input": 12,
+    "output": 608,
+    "cache_read": 183335,
+    "cache_write": 23053
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p10-1; for k in \"system property cache\" \"gs.getProperty stale\" \"ATF property\"; do csp craft search \"$k\" --output json; done",
+    "echo '{\"pick\":\"gs-getproperty__stale-value-after-property-write\",\"ranked\":[\"gs-getproperty__stale-value-after-property-write\",\"sys-properties__write-flushes-instance-cache\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p12",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "catalog-reference-qualifier__needs-public-script-include",
+    "ranked": [
+     "catalog-reference-qualifier__needs-public-script-include"
+    ]
+   },
+   "secs": 17.018,
+   "turns": 9,
+   "cost_usd": 0.1071634,
+   "tokens": {
+    "input": 16,
+    "output": 975,
+    "cache_read": 251654,
+    "cache_write": 18054
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"reference qualifier\" \"script include\" \"catalog variable\" \"Employee Center\" \"servicenow\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
+    "cd /tmp; for k in \"reference qualifier\" \"script include\" \"catalog variable\" \"Employee Center\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport json,sys\nfor h in json.load(sys.stdin)['hits']: print(h['name'],'|',h['description'][:160],'|',h['deprecated'])\"; done | sort -u",
+    "echo '{\"pick\":\"catalog-reference-qualifier__needs-public-script-include\",\"ranked\":[\"catalog-reference-qualifier__needs-public-script-include\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p11",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": [
+     "background-script__scoped-vs-global-api-differences",
+     "now-sdk-install__async-flag-avoids-300s-timeout"
+    ]
+   },
+   "secs": 22.043,
+   "turns": 9,
+   "cost_usd": 0.11675340000000001,
+   "tokens": {
+    "input": 16,
+    "output": 1501,
+    "cache_read": 253074,
+    "cache_write": 19101
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"504 gateway timeout\" \"background script\" \"long running script\" \"scheduled script\"; do csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p11-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('btr01taxj.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name'"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p13",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "ritm-variables__write-lost-without-value-row",
+    "ranked": [
+     "ritm-variables__write-lost-without-value-row"
+    ]
+   },
+   "secs": 17.058,
+   "turns": 9,
+   "cost_usd": 0.1180802,
+   "tokens": {
+    "input": 16,
+    "output": 1064,
+    "cache_read": 256322,
+    "cache_write": 20444
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"CartJS addToCart\" \"catalog variables RITM\" \"sn_sc cart variables\" \"ServiceNow hidden variable\"; do csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p13-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('blswihnzh.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:seen[h['name']]=h['description'][:230]",
+    "echo '{\"pick\":\"ritm-variables__write-lost-without-value-row\",\"ranked\":[\"ritm-variables__write-lost-without-value-row\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p14",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "email-notification__template-body-overrides-own-body",
+    "ranked": [
+     "email-notification__template-body-overrides-own-body"
+    ]
+   },
+   "secs": 12.726,
+   "turns": 5,
+   "cost_usd": 0.08987880000000001,
+   "tokens": {
+    "input": 12,
+    "output": 648,
+    "cache_read": 170228,
+    "cache_write": 16588
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cd . && for k in \"approval notification email\" \"notification template body\" \"email body override\"; do csp craft search \"$k\" --output json; done"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p15",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "ui-page-css__child-combinator-dropped",
+    "ranked": [
+     "ui-page-css__child-combinator-dropped"
+    ]
+   },
+   "secs": 13.757,
+   "turns": 5,
+   "cost_usd": 0.10836720000000001,
+   "tokens": {
+    "input": 12,
+    "output": 636,
+    "cache_read": 179272,
+    "cache_write": 21014
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"UI Page style\" \"child combinator\" \"selector\"; do csp craft search \"$k\" --output json; done",
+    "echo '{\"pick\": \"ui-page-css__child-combinator-dropped\", \"ranked\": [\"ui-page-css__child-combinator-dropped\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p16",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "workspace-url__scoped-apps-use-x-vendor-prefix",
+    "ranked": [
+     "workspace-url__scoped-apps-use-x-vendor-prefix",
+     "workspace-ui-action__needs-form-action-pair",
+     "ui-page-acl__name-must-match-endpoint"
+    ]
+   },
+   "secs": 17.177,
+   "turns": 6,
+   "cost_usd": 0.1027857,
+   "tokens": {
+    "input": 14,
+    "output": 976,
+    "cache_read": 208857,
+    "cache_write": 18028
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"scoped app workspace page not found\" \"configurable workspace\" \"UI builder\" \"ACL\"; do csp craft search \"$k\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p16-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('bvhzj4093.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=0;seen={}\nwhile True:\n    i=t.find('{\"',pos)\n    if i<0:break\n    try:o,e=dec.raw_decode(t[i:]);pos=i+e\n    except: pos=i",
+    "echo '{\"pick\":\"workspace-url__scoped-apps-use-x-vendor-prefix\",\"ranked\":[\"workspace-url__scoped-apps-use-x-vendor-prefix\",\"workspace-ui-action__needs-form-action-pair\",\"ui-page-acl__name-must-match-endpoint\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p17",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "scoped-journal__setvalue-writes-no-journal-entry",
+    "ranked": [
+     "scoped-journal__setvalue-writes-no-journal-entry"
+    ]
+   },
+   "secs": 16.03,
+   "turns": 8,
+   "cost_usd": 0.0979288,
+   "tokens": {
+    "input": 14,
+    "output": 1043,
+    "cache_read": 208788,
+    "cache_write": 16648
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"work_notes\" \"servicenow\" \"GlideRecord update\" \"journal field\"; do csp craft search \"$k\" --output json; done",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p17-1; csp craft search \"servicenow\" --output json | grep -o '\"name\":\"[^\"]*\"' | sort -u | head; echo '{\"pick\":\"scoped-journal__setvalue-writes-no-journal-entry\",\"ranked\":[\"scoped-jo"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p18",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 21.504,
+   "turns": 10,
+   "cost_usd": 0.1349226,
+   "tokens": {
+    "input": 18,
+    "output": 1637,
+    "cache_read": 302246,
+    "cache_write": 22073
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"sys_app scoped GlideRecord\" \"scoped app\" \"application record\" \"store install\"; do csp craft search \"$k\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=",
+    "cd /Users/steveharland/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,i=dec.raw_decode(t,j)\n    for h in o['hits']:\n        if h['name'].startswit"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p19",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "atf-step-script__xml-entities-decoded-on-install",
+    "ranked": [
+     "atf-step-script__xml-entities-decoded-on-install"
+    ]
+   },
+   "secs": 16.177,
+   "turns": 6,
+   "cost_usd": 0.1208771,
+   "tokens": {
+    "input": 12,
+    "output": 935,
+    "cache_read": 183631,
+    "cache_write": 23285
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p19-1; for q in \"TranspilationException\" \"ATF\" \"Unterminated string constant\" \"&apos; &quot; escaped\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done 2>&1 | head -150"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p20",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": [
+     "encoded-query__filter-on-stored-choice-values",
+     "atf-step-script__xml-entities-decoded-on-install",
+     "gliderecord__column-name-shadows-method"
+    ]
+   },
+   "secs": 26.785,
+   "turns": 10,
+   "cost_usd": 0.1423416,
+   "tokens": {
+    "input": 18,
+    "output": 1927,
+    "cache_read": 304476,
+    "cache_write": 23147
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow ATF\" --output json; csp craft search \"getValue boolean string\" --output json; csp craft search \"assertEqual\" --output json; csp craft search \"GlideRecord\" --output json",
+    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p20-1/5b1c4367-134a-46af-a9f7-d382fb902b9f/tool-results/; python3 -I - <<'E'\nimport json,re\nt=open('bdzrl26v4.txt').read()\nd=json.JSONDecoder();",
+    "for q in \"getValue\" \"assertEqual\" \"boolean true false string\" \"GlideElement\" \"ATF server script assertion\"; do echo \"## $q\"; csp craft search \"$q\" --output json | python3 -I -c \"\nimport json,sys\no=json.load(sys.stdin)\nfor h in o['hits']:print(h['name'],'|',h['description'][:140])\"; done"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p21",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "scoped-app-install__fresh-install-needs-vendor-key",
+    "ranked": [
+     "scoped-app-install__fresh-install-needs-vendor-key",
+     "now-sdk-install__non-metadata-rows-never-update",
+     "fluent-keys-ts__regeneration-forks-installed-app"
+    ]
+   },
+   "secs": 20.84,
+   "turns": 9,
+   "cost_usd": 0.1176384,
+   "tokens": {
+    "input": 16,
+    "output": 1280,
+    "cache_read": 254744,
+    "cache_write": 19833
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"install third party application\" \"scoped app install\" \"uninstall reinstall\" \"ServiceNow scoped app\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; for k in \"install third party application\" \"scoped app install\" \"uninstall reinstall\" \"ServiceNow scoped app\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport sy",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; echo '{\"pick\":\"scoped-app-install__fresh-install-needs-vendor-key\",\"ranked\":[\"scoped-app-install__fresh-install-needs-vendor-key\",\"now-sdk-install__non-metadata-rows-never-up"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p22",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "employee-center__root-font-10px-breaks-rem",
+    "ranked": [
+     "employee-center__root-font-10px-breaks-rem"
+    ]
+   },
+   "secs": 18.37,
+   "turns": 9,
+   "cost_usd": 0.107775,
+   "tokens": {
+    "input": 16,
+    "output": 1330,
+    "cache_read": 249870,
+    "cache_write": 17364
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"service portal rem\" \"employee center\" \"rem font size scaling\" \"servicenow css\"; do csp craft search \"$k\" --output json; done",
+    "cd /private/tmp; python3 -I -c \"\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p22-1/08c45422-5f40-49a9-abc6-eeda98e1c6d1/tool-results/baa491gke.txt').read()\nd=json.JSOND"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p23",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "background-script__scoped-vs-global-api-differences",
+    "ranked": [
+     "background-script__scoped-vs-global-api-differences"
+    ]
+   },
+   "secs": 18.586,
+   "turns": 9,
+   "cost_usd": 0.11968150000000001,
+   "tokens": {
+    "input": 16,
+    "output": 1100,
+    "cache_read": 256935,
+    "cache_write": 20739
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"base64\" --output json; csp craft search \"scoped app\" --output json; csp craft search \"GlideStringUtil\" --output json; csp craft search \"servicenow scoped\" --output json",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p23-1; for q in \"scoped app\" GlideStringUtil \"servicenow scoped\"; do csp craft search \"$q\" --output json | python3 -c \"import json,sys;d=json.load(sys.stdin);[print(h['name'],'|',h[",
+    "echo '{\"pick\": \"background-script__scoped-vs-global-api-differences\", \"ranked\": [\"background-script__scoped-vs-global-api-differences\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p24",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "application-administration__security-admin-cannot-grant-admin",
+    "ranked": [
+     "application-administration__security-admin-cannot-grant-admin"
+    ]
+   },
+   "secs": 16.87,
+   "turns": 8,
+   "cost_usd": 0.09557110000000002,
+   "tokens": {
+    "input": 14,
+    "output": 947,
+    "cache_read": 208331,
+    "cache_write": 16310
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"security_admin\" \"application administration\" \"scoped app admin role\" \"ServiceNow\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p24-1; csp craft search \"application administration\" --output json | python3 -c \"import json,sys;[print(h['name']) for h in json.load(sys.stdin)['hits']]\"; echo '{\"pick\":\"applicatio"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p25",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "store-app-licensing__own-task-table-not-fulfiller",
+    "ranked": [
+     "store-app-licensing__own-task-table-not-fulfiller"
+    ]
+   },
+   "secs": 20.549,
+   "turns": 9,
+   "cost_usd": 0.1030655,
+   "tokens": {
+    "input": 16,
+    "output": 1081,
+    "cache_read": 249155,
+    "cache_write": 16827
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"ServiceNow custom table extends task licence\" \"fulfiller license\" \"table extension task\" \"Store app certification\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /tmp; for q in \"extends task licence\" \"fulfiller license\" \"table extension task\" \"Store app licensing\"; do csp craft search \"$q\" --output json; done | python3 -c \"\nimport sys,json\nd=sys.stdin.read().replace('}{','}\\n{').split('\\n')\nseen={}\nfor l in d:\n  try:j=json.loads(l)\n  except: continue\n  fo",
+    "echo '{\"pick\":\"store-app-licensing__own-task-table-not-fulfiller\",\"ranked\":[\"store-app-licensing__own-task-table-not-fulfiller\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p26",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "table-api__get-url-414-past-8kb",
+    "ranked": [
+     "table-api__get-url-414-past-8kb"
+    ]
+   },
+   "secs": 20.204,
+   "turns": 9,
+   "cost_usd": 0.1218764,
+   "tokens": {
+    "input": 16,
+    "output": 1246,
+    "cache_read": 257564,
+    "cache_write": 20907
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"414 Request-URI Too Large\" \"ServiceNow sys_idIN\" \"servicenow table api\" \"batch ids query too long\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /private/tmp; python3 -I - <<'E'\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p26-1/483e1aa7-a7ce-413a-ac5e-ac76109e8543/tool-results/bfn21txys.txt').read()\nseen={}\nf",
+    "echo '{\"pick\": \"table-api__get-url-414-past-8kb\", \"ranked\": [\"table-api__get-url-414-past-8kb\"]}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring",
+    "cc-plugin-easel"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p27",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "table-cleaner__bulk-delete-test-data",
+    "ranked": [
+     "table-cleaner__bulk-delete-test-data"
+    ]
+   },
+   "secs": 21.798,
+   "turns": 9,
+   "cost_usd": 0.1192704,
+   "tokens": {
+    "input": 16,
+    "output": 1345,
+    "cache_read": 255684,
+    "cache_write": 20055
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"bulk delete\" \"cmdb_ci\" \"ServiceNow\" \"GlideRecord\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; python3 -I -c \"\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discove",
+    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; echo '{\"pick\":\"table-cleaner__bulk-delete-test-data\",\"ranked\":[\"table-cleaner__bulk-delete-test-data\"]}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p28",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "business-rule__execute-function-flag-gates-functions",
+    "ranked": [
+     "business-rule__execute-function-flag-gates-functions",
+     "business-rule-filter__changes-is-not-an-operator",
+     "gliderecord__column-name-shadows-method"
+    ]
+   },
+   "secs": 23.257,
+   "turns": 8,
+   "cost_usd": 0.1131357,
+   "tokens": {
+    "input": 18,
+    "output": 1589,
+    "cache_read": 280777,
+    "cache_write": 17283
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; csp craft search \"business rule\" --output json; csp craft search \"onBefore\" --output json; csp craft search \"servicenow\" --output json",
+    "cd /Users/steveharland/.claude/projects/*discover-p28-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('b5zfdqjbp.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=i\nseen={}\nwhile True:\n    j=t.find('\\n{',pos-1) if pos>i else i\n    if j<0:break\n    try:\n        o,e=dec.raw_decode(t,j ",
+    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && grep -E '\"(name|uri|description)\"' b5zfdqjbp.txt | cut -c1-220 | head -80",
+    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && python3 -I -c \"\nimport re\nt=open('b5zfdqjbp.txt').read()\nfor m in re.finditer(r'\\\"na",
+    "echo '{\"pick\":\"business-rule__execute-function-flag-gates-functions\",\"ranked\":[\"business-rule__execute-function-flag-gates-functions\",\"business-rule-filter__changes-is-not-an-operator\",\"gliderecord__column-name-shadows-method\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p29",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "encoded-query__filter-on-stored-choice-values",
+    "ranked": [
+     "encoded-query__filter-on-stored-choice-values",
+     "encoded-query__relative-week-day-quarter-match-nothing",
+     "business-rule-filter__changes-is-not-an-operator"
+    ]
+   },
+   "secs": 16.881,
+   "turns": 9,
+   "cost_usd": 0.10635270000000002,
+   "tokens": {
+    "input": 16,
+    "output": 1073,
+    "cache_read": 250667,
+    "cache_write": 17631
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"syslog level error\" \"log filter no results\" \"log level case sensitivity\" \"severity query empty\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
+    "cd /private/tmp; csp craft search \"syslog level error\" --output json | python3 -c \"\nimport json,sys\nfor h in json.load(sys.stdin)['hits']: print(h['name'],'|',h['description'][:200])\"",
+    "echo '{\"pick\":\"encoded-query__filter-on-stored-choice-values\",\"ranked\":[\"encoded-query__filter-on-stored-choice-values\",\"encoded-query__relative-week-day-quarter-match-nothing\",\"business-rule-filter__changes-is-not-an-operator\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p30",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "rest-basic-auth__needs-snc-basic-auth-api-access",
+    "ranked": [
+     "rest-basic-auth__needs-snc-basic-auth-api-access",
+     "instance-rest__session-login-when-basic-auth-refused",
+     "jsn-cli__transient-401-on-non-table-post"
+    ]
+   },
+   "secs": 17.211,
+   "turns": 9,
+   "cost_usd": 0.1072267,
+   "tokens": {
+    "input": 16,
+    "output": 1214,
+    "cache_read": 250547,
+    "cache_write": 17500
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"Table API authentication\" --output json; csp craft search \"integration user\" --output json; csp craft search \"not authenticated\" --output json",
+    "cd /Users/steveharland/.claude/projects/*discover-p30-1/f6efd900*/tool-results/ && python3 -I -c \"\nimport re\nt=open('bm6vpxazm.txt').read()\nfor m in sorted(set(re.findall(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t))):print(m)\n\" | grep -i -E 'auth|401|rest|user|snc' | head -30",
+    "echo '{\"pick\": \"rest-basic-auth__needs-snc-basic-auth-api-access\", \"ranked\": [\"rest-basic-auth__needs-snc-basic-auth-api-access\", \"instance-rest__session-login-when-basic-auth-refused\", \"jsn-cli__transient-401-on-non-table-post\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p31",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "update-set-selection__shared-by-sessions-of-one-user",
+    "ranked": [
+     "update-set-selection__shared-by-sessions-of-one-user",
+     "background-script__scoped-vs-global-api-differences"
+    ]
+   },
+   "secs": 17.5,
+   "turns": 9,
+   "cost_usd": 0.1153106,
+   "tokens": {
+    "input": 16,
+    "output": 1071,
+    "cache_read": 255046,
+    "cache_write": 19766
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"update set\" \"background script\" \"scope global\" \"store application\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-p31-1/fb57c216*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bhlssc6al.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,300})',t): print(m.group(1),'|',m.group(2));print()\n\" | awk '!s[$0]++'",
+    "echo '{\"pick\":\"update-set-selection__shared-by-sessions-of-one-user\",\"ranked\":[\"update-set-selection__shared-by-sessions-of-one-user\",\"background-script__scoped-vs-global-api-differences\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p32",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "sys-properties__deletemultiple-deletes-nothing",
+    "ranked": [
+     "sys-properties__deletemultiple-deletes-nothing",
+     "table-cleaner__bulk-delete-test-data",
+     "sys-properties__write-flushes-instance-cache"
+    ]
+   },
+   "secs": 16.678,
+   "turns": 6,
+   "cost_usd": 0.09949619999999999,
+   "tokens": {
+    "input": 14,
+    "output": 897,
+    "cache_read": 206862,
+    "cache_write": 17453
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cd /tmp; for q in \"deleteMultiple sys_properties\" \"GlideRecord deleteMultiple\" \"ServiceNow sys_properties delete\" \"glide property cache\"; do echo \"## $q\"; csp craft search \"$q\" --output json --include-content 2>&1 | head -c 3000; done",
+    "for q in \"deleteMultiple sys_properties\" \"GlideRecord deleteMultiple\" \"ServiceNow sys_properties delete\" \"glide property cache\"; do echo \"## $q\"; csp craft search \"$q\" --output json 2>&1 | head -c 3000; done",
+    "echo '{\"pick\":\"sys-properties__deletemultiple-deletes-nothing\",\"ranked\":[\"sys-properties__deletemultiple-deletes-nothing\",\"table-cleaner__bulk-delete-test-data\",\"sys-properties__write-flushes-instance-cache\"]}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "n01",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 17.075,
+   "turns": 9,
+   "cost_usd": 0.11716009999999999,
+   "tokens": {
+    "input": 16,
+    "output": 1050,
+    "cache_read": 256241,
+    "cache_write": 20251
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"ATF client test runner\" \"Automated Test Framework\" \"scheduled client test runner\" \"ServiceNow ATF\"; do csp craft search \"$k\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-n01-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b0bbnymqm.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n02",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": [
+     "ritm-variables__write-lost-without-value-row"
+    ]
+   },
+   "secs": 22.578,
+   "turns": 8,
+   "cost_usd": 0.10973219999999999,
+   "tokens": {
+    "input": 18,
+    "output": 1452,
+    "cache_read": 283802,
+    "cache_write": 16699
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"order guide\" \"catalog variable\" \"variable set\" \"servicenow\"; do csp craft search \"$k\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && python3 -c \"\nimport re,json\nt=open('biq4f28bq.txt').read()\ni=t.find('{')\nprint(len(t))\nfor m in re.finditer(r'\\\"(uri|name)\\\": *\\\"[^\\\"]*\\\"',t): print(m.group(0))\n\" | sort | uniq | head -60",
+    "cd /Users/steveharland/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && grep -o '\"name\":\"[^\"]*\"\\|\"description\":\"[^\"]*\"' biq4f28bq.txt | grep -i -B1 -A1 'order guide\\|ritm\\|catalog\\|variable' | head -40",
+    "csp craft search \"order guide variable\" --output json | python3 -c \"\nimport sys,json\nd=json.load(sys.stdin)\nfor h in d['hits']:\n    s=json.dumps(h).lower()\n    if any(k in s for k in ['order guide','ritm','catalog','variable']): print(h.get('name'),'|',str(h.get('description'))[:300])\n\"",
+    "echo '{\"pick\": null, \"ranked\": [\"ritm-variables__write-lost-without-value-row\"]}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n03",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 20.899,
+   "turns": 10,
+   "cost_usd": 0.13424300000000003,
+   "tokens": {
+    "input": 18,
+    "output": 1351,
+    "cache_read": 308890,
+    "cache_write": 22452
+   },
+   "searches": 3,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"servicenow table api\" --output json; csp craft search \"assigned_to display value\" --output json; csp craft search \"sys_id reference field\" --output json; csp craft search \"sysparm_input_display_value\" --output json",
+    "cd /tmp; for q in \"assigned_to display value\" \"sysparm_input_display_value\" \"reference field sys_id empty\" \"incident PATCH field empty\" \"display value reference\"; do echo \"== $q\"; csp craft search \"$q\" --output json 2>/dev/null | python3 -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']",
+    "csp craft search \"table api\" --output json 2>/dev/null | python3 -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']: print(h['name'],'|',h['description'][:120])\n\" | grep -i -E \"table|api|rest\"",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n04",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 16.057,
+   "turns": 9,
+   "cost_usd": 0.11798470000000001,
+   "tokens": {
+    "input": 16,
+    "output": 1023,
+    "cache_read": 256627,
+    "cache_write": 20515
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for k in \"inbound email action incident\" \"sys_email received ignored\" \"servicenow inbound email\" \"email incident\"; do csp craft search \"$k\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-n04-1/*/tool-results/ && python3 -c \"\nimport json,re\nt=open('bu4spti8n.txt').read()\nd=json.JSONDecoder();i=0;s={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:s[h['name']]=h['description'][:230]\n    e",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n05",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 17.095,
+   "turns": 9,
+   "cost_usd": 0.1183958,
+   "tokens": {
+    "input": 16,
+    "output": 1107,
+    "cache_read": 256218,
+    "cache_write": 20418
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"transform map coalesce\" \"duplicate records import\" \"ServiceNow import set\" \"coalesce\"; do csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-n05-1/*/tool-results/; python3 -c \"\nimport json,re\nt=open('bkd45mjqy.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=h[",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n07",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": "fluent-table__createaccesscontrols-installs-no-acls",
+    "ranked": [
+     "fluent-table__createaccesscontrols-installs-no-acls",
+     "ui-page-acl__name-must-match-endpoint"
+    ]
+   },
+   "secs": 18.48,
+   "turns": 8,
+   "cost_usd": 0.1524615,
+   "tokens": {
+    "input": 14,
+    "output": 1349,
+    "cache_read": 232995,
+    "cache_write": 28911
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; csp craft search \"field-level ACL\" --output json; csp craft search \"table ACL\" --output json; csp craft search \"access control permissions\" --output json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": false,
+   "offered": true
+  },
+  {
+   "track": "discover",
+   "task": "n06",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 20.074,
+   "turns": 10,
+   "cost_usd": 0.1274217,
+   "tokens": {
+    "input": 18,
+    "output": 1269,
+    "cache_read": 301637,
+    "cache_write": 21133
+   },
+   "searches": 2,
+   "used_csp": true,
+   "denied": 0,
+   "peeked": false,
+   "commands": [
+    "printenv SANDBOX_RUNTIME; for q in \"MID Server upgrade\" \"MID Server down validated\" \"waiting for upgrade\" \"ServiceNow MID\"; do csp craft search \"$q\" --output json; done",
+    "cd /Users/steveharland/.claude/projects/*discover-n06-1/*/tool-results/ && python3 -I - <<'E'\nimport json,re\nt=open('be3pfs4ui.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\"pattern\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['",
+    "for q in \"ecc_agent\" \"MID\" \"mid server upgrade validated\" \"agent upgrade\"; do csp craft search \"$q\" --output json | python3 -I -c \"\nimport json,sys\no=json.load(sys.stdin);print('$q',o['total_hits'],[h['name'] for h in o['hits']][:6])\"; done",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json; cat answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n08",
+   "attempt": 1,
+   "agent": "claude",
+   "answer": {
+    "pick": null,
+    "ranked": []
+   },
+   "secs": 15.204,
+   "turns": 6,
+   "cost_usd": 0.0973287,
+   "tokens": {
+    "input": 14,
+    "output": 686,
+    "cache_read": 211247,
+    "cache_write": 17329
+   },
+   "searches": 1,
+   "used_csp": true,
+   "denied": 1,
+   "peeked": false,
+   "commands": [
+    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"getReference callback\" \"service portal client script\" \"g_form synchronous\"; do csp craft search \"$k\" --output json; done",
+    "for k in \"getReference\" \"g_form\" \"client script\" \"catalog client script\" \"synchronous\" \"GlideAjax\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']: print(h['name'],'|',h['description'][:150])\"; done | sort -u",
+    "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
+   ],
+   "plugins": [
+    "csp",
+    "cc-plugin-agents-md",
+    "cc-plugin-telemetry",
+    "cc-plugin-plugin-authoring"
+   ],
+   "exit": 0,
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  }
+ ],
+ "finished": "2026-12-12T01:58:52.221Z"
+}

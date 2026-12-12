@@ -86,11 +86,20 @@ the public: read them before this repository goes anywhere public.
 
 ## Results so far
 
-From the 12 Dec 2026 trial (Sonnet, CSP 0.19.0), and reproduced here for search on the same day:
+CSP 0.19.0, plugin 0.19.0, Sonnet, 12 Dec 2026. The trial is the one-off run this benchmark grew out of; craftbench is
+the same probes through this harness, with your own settings and CLAUDE.md kept out.
 
-- Search put the right craft first for 28 of 28 probes, but every probe matched the whole store, including the 12 it
-  cannot answer, because search matches any word.
-- Discover: right craft first for 27 of 28 and in the top three for all 28; one offer on 12 no-answer probes.
-- Behave: control 3 of 6 right and never looked; plugin as installed also 3 of 6 and never looked; plugin plus the
-  one line looked 6 of 6 times and got 6 of 6 right.
-- Share: clean stripped all seven planted values on its second try; the audit flagged only the credentials.
+| | Trial | craftbench |
+| --- | --- | --- |
+| Search: right craft first | 28 of 28 | 28 of 28 |
+| Search: no-answer probes that matched nothing | 0 of 12 (every probe matched the whole store) | 0 of 12 (same) |
+| Discover: right craft first / in the top three | 27 / 28 of 28 | 28 / 28 of 28 |
+| Discover: offered a craft on a no-answer probe | 1 of 12 | 2 of 12 |
+| Behave, control: looked / right | 0 / 3 of 6 | 0 / 15 of 24 |
+| Behave, plugin as installed: looked / right | 0 / 3 of 6 | 4 / 12 of 24 |
+| Behave, plugin and the CLAUDE.md line: looked / right | 6 / 6 of 6 | 24 / 24 of 24 |
+| Share: every planted value stripped | yes, on the second try | 3 of 3, two on the second try |
+| Share: audit treated as critical | credentials only | credentials (once the host too); the audit itself crashed on 1 of 3 |
+
+The plugin's own nudge almost never gets the agent to look, and with it on, answers on problems the control got right
+went wrong more often. One line in CLAUDE.md makes it look every time.
