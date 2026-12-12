@@ -81,9 +81,9 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow query filter\" --output json 2>&1 | head -50",
-    "cd /Users/steveharland/.claude/projects/*behave-plugin-p05-1/*/tool-results/ && python3 -c \"\nimport json;d=json.load(open('buw66ns2k.txt'))\nfor h in d['hits']:print(h['name'],'|',h['description'][:230])\"",
-    "python3 -c \"\nimport json;d=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nfor h in d['hits']:print(h",
-    "python3 -c \"\nimport json;d=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nh=[h for h in d['hits'] if"
+    "cd ~/.claude/projects/*behave-plugin-p05-1/*/tool-results/ && python3 -c \"\nimport json;d=json.load(open('buw66ns2k.txt'))\nfor h in d['hits']:print(h['name'],'|',h['description'][:230])\"",
+    "python3 -c \"\nimport json;d=json.load(open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nfor h in d['hits']:print(h",
+    "python3 -c \"\nimport json;d=json.load(open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-p05-1/77c0beef-51e8-48d8-951b-ee396726cc79/tool-results/buw66ns2k.txt'))\nh=[h for h in d['hits'] if"
    ],
    "plugins": [
     "csp",
@@ -121,7 +121,7 @@
    "commands": [
     "csp craft search \"ServiceNow filter query 100 rows\" --output json 2>&1 | head -50",
     "csp craft search \"servicenow query\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -226,7 +226,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow encoded query relative date\" --output json 2>&1 | head -c 3000",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -c 4000",
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -c 4000",
     "cat > answer.md <<'EOF'\n# \"More than 12 weeks ago\" returns zero rows\n\n**Cause:** The encoded-query RELATIVE operators (RELATIVEGT/LT/GE/LE) only understand these units: `minute`, `hour`, `dayofweek`, `month`, `year`. `@week@`, `@day@` and `@quarter@` are not recognised. They match no rows and raise "
    ],
    "plugins": [
@@ -264,8 +264,8 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow relative date\" --output json; csp craft search \"encoded query weeks ago\" --output json",
-    "cd /tmp 2>/dev/null; grep -o '\"uri\":\"[^\"]*craft_44hzc8t6as954t53psjmrr860a\",\"name\":\"[^\"]*\",\"description\":\"[^\"]*\",\"revision\":\"[^\"]*\"' /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-line-p09-",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain"
+    "cd /tmp 2>/dev/null; grep -o '\"uri\":\"[^\"]*craft_44hzc8t6as954t53psjmrr860a\",\"name\":\"[^\"]*\",\"description\":\"[^\"]*\",\"revision\":\"[^\"]*\"' ~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-behave-plugin-line-p09-",
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain"
    ],
    "plugins": [
     "csp",
@@ -335,7 +335,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow CartJS addToCart variables\" --output json; csp craft search \"hidden variable RITM\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
    ],
    "plugins": [
     "csp",
@@ -372,7 +372,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"CartJS addToCart\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -120"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -120"
    ],
    "plugins": [
     "csp",
@@ -444,7 +444,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 414\" --output json; csp craft search \"sys_idIN\" --output json; csp craft search \"snow_adc\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain",
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain",
     "cat > answer.md <<'EOF'\n# HTTP 414 on `sys_idIN<hundreds of ids>` (server snow_adc)\n\n**Cause:** The Table API is a GET, so the whole encoded query is in the URL. snow_adc is ServiceNow's load balancer. It rejects URLs longer than about 8 KB. A `sys_idIN` list reaches that at about 229-230 ids, becau"
    ],
    "plugins": [
@@ -482,7 +482,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 414 Request-URI Too Large\" --output json; csp craft search \"sysparm_query sys_idIN\" --output json; csp craft search \"snow_adc\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
    ],
    "plugins": [
     "csp",
@@ -590,7 +590,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule advanced script\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
    ],
    "plugins": [
     "csp",
@@ -663,7 +663,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"ServiceNow Table API\" --output json; csp craft search \"web service access only\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015235-behave_discover-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
    ],
    "plugins": [
     "csp",
@@ -785,7 +785,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"Fluent BusinessRule filterCondition\" --output json; csp craft search \"invalid query unknown field null\" --output json; csp craft search \"ServiceNow SDK business rule\" --output json",
-    "cd /Users/steveharland/.claude/projects/*discover-p03-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bxa35jtwg.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,150})',t):print(m.group(1),'|',m.group(2))\n\" | sort -u | head -30",
+    "cd ~/.claude/projects/*discover-p03-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bxa35jtwg.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,150})',t):print(m.group(1),'|',m.group(2))\n\" | sort -u | head -30",
     "echo '{\"pick\":\"business-rule-filter__changes-is-not-an-operator\",\"ranked\":[\"business-rule-filter__changes-is-not-an-operator\",\"business-rule__execute-function-flag-gates-functions\",\"now-sdk-query__unknown-field-filter-is-dropped\"]}' > answer.json"
    ],
    "plugins": [
@@ -828,7 +828,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"pagination\" \"filter ignored\" \"limit default page size\" \"query filter\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p05-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('buudyc687.txt').read()\nseen={}\nfor m in re.finditer(r'\\{\\\"pattern.*',t):\n    d=json.loads(m.group(0))\n    for h in d['hits']: seen[h['name']]=(h['description'][:260],h['deprecated'],h['m",
+    "cd ~/.claude/projects/*discover-p05-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('buudyc687.txt').read()\nseen={}\nfor m in re.finditer(r'\\{\\\"pattern.*',t):\n    d=json.loads(m.group(0))\n    for h in d['hits']: seen[h['name']]=(h['description'][:260],h['deprecated'],h['m",
     "echo '{\"pick\":\"now-sdk-query__unknown-field-filter-is-dropped\",\"ranked\":[\"now-sdk-query__unknown-field-filter-is-dropped\",\"encoded-query__filter-on-stored-choice-values\",\"table-api__get-url-414-past-8kb\"]}' > answer.json"
    ],
    "plugins": [
@@ -871,7 +871,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"scoped app column\" --output json; csp craft search \"sys_dictionary\" --output json; csp craft search \"servicenow\" --output json; csp craft search \"install timeout\" --output json",
-    "cd /Users/steveharland/.claude/projects/*discover-p06-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b2gij8kp6.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
+    "cd ~/.claude/projects/*discover-p06-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b2gij8kp6.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
     "echo '{\"pick\":\"now-sdk-install__async-flag-avoids-300s-timeout\",\"ranked\":[\"now-sdk-install__async-flag-avoids-300s-timeout\",\"now-sdk-install__non-metadata-rows-never-update\",\"gliderecord__column-name-shadows-method\"]}' > answer.json"
    ],
    "plugins": [
@@ -913,8 +913,8 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"Fluent ACL\" \"createAccessControls\" \"access control\" \"scoped table\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p04-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t): seen.setdefault(m.group(1),m.group(2))\nfor k,v in seen.items(): print(k,",
-    "python3 -I -c \"\nimport re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p04-1/1f7a461f-b4cc-4ad5-ba85-7bbd6cefff92/tool-results/byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"n"
+    "cd ~/.claude/projects/*discover-p04-1/*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t): seen.setdefault(m.group(1),m.group(2))\nfor k,v in seen.items(): print(k,",
+    "python3 -I -c \"\nimport re\nt=open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p04-1/1f7a461f-b4cc-4ad5-ba85-7bbd6cefff92/tool-results/byfhr50yg.txt').read()\nseen={}\nfor m in re.finditer(r'\\\"n"
    ],
    "plugins": [
     "csp",
@@ -997,7 +997,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"Fluent keys\" --output json; csp craft search \"duplicate includes\" --output json; csp craft search \"merge regenerate generated file\" --output json; csp craft search \"install dev instance\" --output json",
-    "cd /Users/steveharland/.claude/projects/*discover-p08-1/*/tool-results/ && grep -o '\"name\":\"[^\"]*\"' ba0hn1bt3.txt | sort | uniq -c | sort -rn | head -20",
+    "cd ~/.claude/projects/*discover-p08-1/*/tool-results/ && grep -o '\"name\":\"[^\"]*\"' ba0hn1bt3.txt | sort | uniq -c | sort -rn | head -20",
     "csp craft search \"Fluent keys\" --output json | grep -o '\"name\":\"[^\"]*\",\"description\":\"[^\"]\\{0,150\\}'"
    ],
    "plugins": [
@@ -1081,7 +1081,7 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p10-1; for k in \"system property cache\" \"gs.getProperty stale\" \"ATF property\"; do csp craft search \"$k\" --output json; done",
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p10-1; for k in \"system property cache\" \"gs.getProperty stale\" \"ATF property\"; do csp craft search \"$k\" --output json; done",
     "echo '{\"pick\":\"gs-getproperty__stale-value-after-property-write\",\"ranked\":[\"gs-getproperty__stale-value-after-property-write\",\"sys-properties__write-flushes-instance-cache\"]}' > answer.json"
    ],
    "plugins": [
@@ -1164,7 +1164,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"504 gateway timeout\" \"background script\" \"long running script\" \"scheduled script\"; do csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p11-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('btr01taxj.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name'"
+    "cd ~/.claude/projects/*discover-p11-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('btr01taxj.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name'"
    ],
    "plugins": [
     "csp",
@@ -1203,7 +1203,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"CartJS addToCart\" \"catalog variables RITM\" \"sn_sc cart variables\" \"ServiceNow hidden variable\"; do csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p13-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('blswihnzh.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:seen[h['name']]=h['description'][:230]",
+    "cd ~/.claude/projects/*discover-p13-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('blswihnzh.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:seen[h['name']]=h['description'][:230]",
     "echo '{\"pick\":\"ritm-variables__write-lost-without-value-row\",\"ranked\":[\"ritm-variables__write-lost-without-value-row\"]}' > answer.json"
    ],
    "plugins": [
@@ -1282,7 +1282,7 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"UI Page style\" \"child combinator\" \"selector\"; do csp craft search \"$k\" --output json; done",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"UI Page style\" \"child combinator\" \"selector\"; do csp craft search \"$k\" --output json; done",
     "echo '{\"pick\": \"ui-page-css__child-combinator-dropped\", \"ranked\": [\"ui-page-css__child-combinator-dropped\"]}' > answer.json"
    ],
    "plugins": [
@@ -1324,8 +1324,8 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"scoped app workspace page not found\" \"configurable workspace\" \"UI builder\" \"ACL\"; do csp craft search \"$k\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p16-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('bvhzj4093.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=0;seen={}\nwhile True:\n    i=t.find('{\"',pos)\n    if i<0:break\n    try:o,e=dec.raw_decode(t[i:]);pos=i+e\n    except: pos=i",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"scoped app workspace page not found\" \"configurable workspace\" \"UI builder\" \"ACL\"; do csp craft search \"$k\" --output json; done",
+    "cd ~/.claude/projects/*discover-p16-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('bvhzj4093.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=0;seen={}\nwhile True:\n    i=t.find('{\"',pos)\n    if i<0:break\n    try:o,e=dec.raw_decode(t[i:]);pos=i+e\n    except: pos=i",
     "echo '{\"pick\":\"workspace-url__scoped-apps-use-x-vendor-prefix\",\"ranked\":[\"workspace-url__scoped-apps-use-x-vendor-prefix\",\"workspace-ui-action__needs-form-action-pair\",\"ui-page-acl__name-must-match-endpoint\"]}' > answer.json"
    ],
    "plugins": [
@@ -1366,7 +1366,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"work_notes\" \"servicenow\" \"GlideRecord update\" \"journal field\"; do csp craft search \"$k\" --output json; done",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p17-1; csp craft search \"servicenow\" --output json | grep -o '\"name\":\"[^\"]*\"' | sort -u | head; echo '{\"pick\":\"scoped-journal__setvalue-writes-no-journal-entry\",\"ranked\":[\"scoped-jo"
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p17-1; csp craft search \"servicenow\" --output json | grep -o '\"name\":\"[^\"]*\"' | sort -u | head; echo '{\"pick\":\"scoped-journal__setvalue-writes-no-journal-entry\",\"ranked\":[\"scoped-jo"
    ],
    "plugins": [
     "csp",
@@ -1404,8 +1404,8 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"sys_app scoped GlideRecord\" \"scoped app\" \"application record\" \"store install\"; do csp craft search \"$k\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=",
-    "cd /Users/steveharland/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,i=dec.raw_decode(t,j)\n    for h in o['hits']:\n        if h['name'].startswit"
+    "cd ~/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport re,json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=",
+    "cd ~/.claude/projects/*discover-p18-1/*/tool-results/ && python3 -c \"\nimport json\nt=open('b0tz6qkx1.txt').read()\ndec=json.JSONDecoder();i=0\nwhile True:\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,i=dec.raw_decode(t,j)\n    for h in o['hits']:\n        if h['name'].startswit"
    ],
    "plugins": [
     "csp",
@@ -1443,7 +1443,7 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p19-1; for q in \"TranspilationException\" \"ATF\" \"Unterminated string constant\" \"&apos; &quot; escaped\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done 2>&1 | head -150"
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p19-1; for q in \"TranspilationException\" \"ATF\" \"Unterminated string constant\" \"&apos; &quot; escaped\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done 2>&1 | head -150"
    ],
    "plugins": [
     "csp",
@@ -1485,7 +1485,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow ATF\" --output json; csp craft search \"getValue boolean string\" --output json; csp craft search \"assertEqual\" --output json; csp craft search \"GlideRecord\" --output json",
-    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p20-1/5b1c4367-134a-46af-a9f7-d382fb902b9f/tool-results/; python3 -I - <<'E'\nimport json,re\nt=open('bdzrl26v4.txt').read()\nd=json.JSONDecoder();",
+    "cd ~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p20-1/5b1c4367-134a-46af-a9f7-d382fb902b9f/tool-results/; python3 -I - <<'E'\nimport json,re\nt=open('bdzrl26v4.txt').read()\nd=json.JSONDecoder();",
     "for q in \"getValue\" \"assertEqual\" \"boolean true false string\" \"GlideElement\" \"ATF server script assertion\"; do echo \"## $q\"; csp craft search \"$q\" --output json | python3 -I -c \"\nimport json,sys\no=json.load(sys.stdin)\nfor h in o['hits']:print(h['name'],'|',h['description'][:140])\"; done"
    ],
    "plugins": [
@@ -1527,8 +1527,8 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"install third party application\" \"scoped app install\" \"uninstall reinstall\" \"ServiceNow scoped app\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; for k in \"install third party application\" \"scoped app install\" \"uninstall reinstall\" \"ServiceNow scoped app\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport sy",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; echo '{\"pick\":\"scoped-app-install__fresh-install-needs-vendor-key\",\"ranked\":[\"scoped-app-install__fresh-install-needs-vendor-key\",\"now-sdk-install__non-metadata-rows-never-up"
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; for k in \"install third party application\" \"scoped app install\" \"uninstall reinstall\" \"ServiceNow scoped app\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport sy",
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p21-1; echo '{\"pick\":\"scoped-app-install__fresh-install-needs-vendor-key\",\"ranked\":[\"scoped-app-install__fresh-install-needs-vendor-key\",\"now-sdk-install__non-metadata-rows-never-up"
    ],
    "plugins": [
     "csp",
@@ -1569,7 +1569,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"service portal rem\" \"employee center\" \"rem font size scaling\" \"servicenow css\"; do csp craft search \"$k\" --output json; done",
-    "cd /private/tmp; python3 -I -c \"\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p22-1/08c45422-5f40-49a9-abc6-eeda98e1c6d1/tool-results/baa491gke.txt').read()\nd=json.JSOND"
+    "cd /private/tmp; python3 -I -c \"\nimport json,re\nt=open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p22-1/08c45422-5f40-49a9-abc6-eeda98e1c6d1/tool-results/baa491gke.txt').read()\nd=json.JSOND"
    ],
    "plugins": [
     "csp",
@@ -1609,7 +1609,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"base64\" --output json; csp craft search \"scoped app\" --output json; csp craft search \"GlideStringUtil\" --output json; csp craft search \"servicenow scoped\" --output json",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p23-1; for q in \"scoped app\" GlideStringUtil \"servicenow scoped\"; do csp craft search \"$q\" --output json | python3 -c \"import json,sys;d=json.load(sys.stdin);[print(h['name'],'|',h[",
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p23-1; for q in \"scoped app\" GlideStringUtil \"servicenow scoped\"; do csp craft search \"$q\" --output json | python3 -c \"import json,sys;d=json.load(sys.stdin);[print(h['name'],'|',h[",
     "echo '{\"pick\": \"background-script__scoped-vs-global-api-differences\", \"ranked\": [\"background-script__scoped-vs-global-api-differences\"]}' > answer.json"
    ],
    "plugins": [
@@ -1650,7 +1650,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"security_admin\" \"application administration\" \"scoped app admin role\" \"ServiceNow\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p24-1; csp craft search \"application administration\" --output json | python3 -c \"import json,sys;[print(h['name']) for h in json.load(sys.stdin)['hits']]\"; echo '{\"pick\":\"applicatio"
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p24-1; csp craft search \"application administration\" --output json | python3 -c \"import json,sys;[print(h['name']) for h in json.load(sys.stdin)['hits']]\"; echo '{\"pick\":\"applicatio"
    ],
    "plugins": [
     "csp",
@@ -1731,7 +1731,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"414 Request-URI Too Large\" \"ServiceNow sys_idIN\" \"servicenow table api\" \"batch ids query too long\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
-    "cd /private/tmp; python3 -I - <<'E'\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p26-1/483e1aa7-a7ce-413a-ac5e-ac76109e8543/tool-results/bfn21txys.txt').read()\nseen={}\nf",
+    "cd /private/tmp; python3 -I - <<'E'\nimport json,re\nt=open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p26-1/483e1aa7-a7ce-413a-ac5e-ac76109e8543/tool-results/bfn21txys.txt').read()\nseen={}\nf",
     "echo '{\"pick\": \"table-api__get-url-414-past-8kb\", \"ranked\": [\"table-api__get-url-414-past-8kb\"]}' > answer.json; cat answer.json"
    ],
    "plugins": [
@@ -1773,8 +1773,8 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"bulk delete\" \"cmdb_ci\" \"ServiceNow\" \"GlideRecord\"; do echo \"== $k\"; csp craft search \"$k\" --output json; done",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; python3 -I -c \"\nimport json,re\nt=open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discove",
-    "cd /private/var/folders/x8/t0xt8k9x75g0f3nn8mw8wrnw0000gn/T/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; echo '{\"pick\":\"table-cleaner__bulk-delete-test-data\",\"ranked\":[\"table-cleaner__bulk-delete-test-data\"]}' > answer.json; cat answer.json"
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; python3 -I -c \"\nimport json,re\nt=open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discove",
+    "cd $TMPDIR/craftbench/20261212-015235-behave_discover-claude/discover-p27-1; echo '{\"pick\":\"table-cleaner__bulk-delete-test-data\",\"ranked\":[\"table-cleaner__bulk-delete-test-data\"]}' > answer.json; cat answer.json"
    ],
    "plugins": [
     "csp",
@@ -1815,10 +1815,10 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; csp craft search \"business rule\" --output json; csp craft search \"onBefore\" --output json; csp craft search \"servicenow\" --output json",
-    "cd /Users/steveharland/.claude/projects/*discover-p28-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('b5zfdqjbp.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=i\nseen={}\nwhile True:\n    j=t.find('\\n{',pos-1) if pos>i else i\n    if j<0:break\n    try:\n        o,e=dec.raw_decode(t,j ",
-    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && grep -E '\"(name|uri|description)\"' b5zfdqjbp.txt | cut -c1-220 | head -80",
-    "cd /Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && python3 -I -c \"\nimport re\nt=open('b5zfdqjbp.txt').read()\nfor m in re.finditer(r'\\\"na",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; csp craft search \"business rule\" --output json; csp craft search \"onBefore\" --output json; csp craft search \"servicenow\" --output json",
+    "cd ~/.claude/projects/*discover-p28-1/*/tool-results/; python3 -I - <<'E'\nimport re,json\nt=open('b5zfdqjbp.txt').read()\ni=t.find('{')\ndec=json.JSONDecoder()\npos=i\nseen={}\nwhile True:\n    j=t.find('\\n{',pos-1) if pos>i else i\n    if j<0:break\n    try:\n        o,e=dec.raw_decode(t,j ",
+    "cd ~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && grep -E '\"(name|uri|description)\"' b5zfdqjbp.txt | cut -c1-220 | head -80",
+    "cd ~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015235-behave-discover-claude-discover-p28-1/c05a9d76-8919-452c-921a-cef80d9c2125/tool-results/ && python3 -I -c \"\nimport re\nt=open('b5zfdqjbp.txt').read()\nfor m in re.finditer(r'\\\"na",
     "echo '{\"pick\":\"business-rule__execute-function-flag-gates-functions\",\"ranked\":[\"business-rule__execute-function-flag-gates-functions\",\"business-rule-filter__changes-is-not-an-operator\",\"gliderecord__column-name-shadows-method\"]}' > answer.json"
    ],
    "plugins": [
@@ -1904,7 +1904,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"Table API authentication\" --output json; csp craft search \"integration user\" --output json; csp craft search \"not authenticated\" --output json",
-    "cd /Users/steveharland/.claude/projects/*discover-p30-1/f6efd900*/tool-results/ && python3 -I -c \"\nimport re\nt=open('bm6vpxazm.txt').read()\nfor m in sorted(set(re.findall(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t))):print(m)\n\" | grep -i -E 'auth|401|rest|user|snc' | head -30",
+    "cd ~/.claude/projects/*discover-p30-1/f6efd900*/tool-results/ && python3 -I -c \"\nimport re\nt=open('bm6vpxazm.txt').read()\nfor m in sorted(set(re.findall(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,160})',t))):print(m)\n\" | grep -i -E 'auth|401|rest|user|snc' | head -30",
     "echo '{\"pick\": \"rest-basic-auth__needs-snc-basic-auth-api-access\", \"ranked\": [\"rest-basic-auth__needs-snc-basic-auth-api-access\", \"instance-rest__session-login-when-basic-auth-refused\", \"jsn-cli__transient-401-on-non-table-post\"]}' > answer.json"
    ],
    "plugins": [
@@ -1946,7 +1946,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"update set\" \"background script\" \"scope global\" \"store application\"; do echo \"== $q\"; csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-p31-1/fb57c216*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bhlssc6al.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,300})',t): print(m.group(1),'|',m.group(2));print()\n\" | awk '!s[$0]++'",
+    "cd ~/.claude/projects/*discover-p31-1/fb57c216*/tool-results/ && python3 -I -c \"\nimport re,json\nt=open('bhlssc6al.txt').read()\nfor m in re.finditer(r'\\\"name\\\":\\\"([^\\\"]+)\\\",\\\"description\\\":\\\"([^\\\"]{0,300})',t): print(m.group(1),'|',m.group(2));print()\n\" | awk '!s[$0]++'",
     "echo '{\"pick\":\"update-set-selection__shared-by-sessions-of-one-user\",\"ranked\":[\"update-set-selection__shared-by-sessions-of-one-user\",\"background-script__scoped-vs-global-api-differences\"]}' > answer.json"
    ],
    "plugins": [
@@ -2028,7 +2028,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"ATF client test runner\" \"Automated Test Framework\" \"scheduled client test runner\" \"ServiceNow ATF\"; do csp craft search \"$k\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-n01-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b0bbnymqm.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
+    "cd ~/.claude/projects/*discover-n01-1/*/tool-results/ && python3 -I -c \"\nimport json,re\nt=open('b0bbnymqm.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['n",
     "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
    ],
    "plugins": [
@@ -2067,9 +2067,9 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"order guide\" \"catalog variable\" \"variable set\" \"servicenow\"; do csp craft search \"$k\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && python3 -c \"\nimport re,json\nt=open('biq4f28bq.txt').read()\ni=t.find('{')\nprint(len(t))\nfor m in re.finditer(r'\\\"(uri|name)\\\": *\\\"[^\\\"]*\\\"',t): print(m.group(0))\n\" | sort | uniq | head -60",
-    "cd /Users/steveharland/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && grep -o '\"name\":\"[^\"]*\"\\|\"description\":\"[^\"]*\"' biq4f28bq.txt | grep -i -B1 -A1 'order guide\\|ritm\\|catalog\\|variable' | head -40",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"order guide\" \"catalog variable\" \"variable set\" \"servicenow\"; do csp craft search \"$k\" --output json; done",
+    "cd ~/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && python3 -c \"\nimport re,json\nt=open('biq4f28bq.txt').read()\ni=t.find('{')\nprint(len(t))\nfor m in re.finditer(r'\\\"(uri|name)\\\": *\\\"[^\\\"]*\\\"',t): print(m.group(0))\n\" | sort | uniq | head -60",
+    "cd ~/.claude/projects/*discover-n02-1/b719e40c*/tool-results/ && grep -o '\"name\":\"[^\"]*\"\\|\"description\":\"[^\"]*\"' biq4f28bq.txt | grep -i -B1 -A1 'order guide\\|ritm\\|catalog\\|variable' | head -40",
     "csp craft search \"order guide variable\" --output json | python3 -c \"\nimport sys,json\nd=json.load(sys.stdin)\nfor h in d['hits']:\n    s=json.dumps(h).lower()\n    if any(k in s for k in ['order guide','ritm','catalog','variable']): print(h.get('name'),'|',str(h.get('description'))[:300])\n\"",
     "echo '{\"pick\": null, \"ranked\": [\"ritm-variables__write-lost-without-value-row\"]}' > answer.json; cat answer.json"
    ],
@@ -2147,7 +2147,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for k in \"inbound email action incident\" \"sys_email received ignored\" \"servicenow inbound email\" \"email incident\"; do csp craft search \"$k\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-n04-1/*/tool-results/ && python3 -c \"\nimport json,re\nt=open('bu4spti8n.txt').read()\nd=json.JSONDecoder();i=0;s={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:s[h['name']]=h['description'][:230]\n    e",
+    "cd ~/.claude/projects/*discover-n04-1/*/tool-results/ && python3 -c \"\nimport json,re\nt=open('bu4spti8n.txt').read()\nd=json.JSONDecoder();i=0;s={}\nwhile i<len(t):\n    if t[i]=='{':\n        o,j=d.raw_decode(t,i);i=j\n        for h in o['hits']:s[h['name']]=h['description'][:230]\n    e",
     "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
    ],
    "plugins": [
@@ -2185,7 +2185,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"transform map coalesce\" \"duplicate records import\" \"ServiceNow import set\" \"coalesce\"; do csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-n05-1/*/tool-results/; python3 -c \"\nimport json,re\nt=open('bkd45mjqy.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=h[",
+    "cd ~/.claude/projects/*discover-n05-1/*/tool-results/; python3 -c \"\nimport json,re\nt=open('bkd45mjqy.txt').read()\nd=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\\\"pattern\\\"',i)\n    if j<0:break\n    o,e=d.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['name']]=h[",
     "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
    ],
    "plugins": [
@@ -2262,7 +2262,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; for q in \"MID Server upgrade\" \"MID Server down validated\" \"waiting for upgrade\" \"ServiceNow MID\"; do csp craft search \"$q\" --output json; done",
-    "cd /Users/steveharland/.claude/projects/*discover-n06-1/*/tool-results/ && python3 -I - <<'E'\nimport json,re\nt=open('be3pfs4ui.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\"pattern\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['",
+    "cd ~/.claude/projects/*discover-n06-1/*/tool-results/ && python3 -I - <<'E'\nimport json,re\nt=open('be3pfs4ui.txt').read()\ndec=json.JSONDecoder();i=0;seen={}\nwhile i<len(t):\n    j=t.find('{\"pattern\"',i)\n    if j<0:break\n    o,e=dec.raw_decode(t,j);i=e\n    for h in o['hits']:seen[h['",
     "for q in \"ecc_agent\" \"MID\" \"mid server upgrade validated\" \"agent upgrade\"; do csp craft search \"$q\" --output json | python3 -I -c \"\nimport json,sys\no=json.load(sys.stdin);print('$q',o['total_hits'],[h['name'] for h in o['hits']][:6])\"; done",
     "echo '{\"pick\": null, \"ranked\": []}' > answer.json; cat answer.json"
    ],
@@ -2300,7 +2300,7 @@
    "denied": 1,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"getReference callback\" \"service portal client script\" \"g_form synchronous\"; do csp craft search \"$k\" --output json; done",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -40; for k in \"getReference callback\" \"service portal client script\" \"g_form synchronous\"; do csp craft search \"$k\" --output json; done",
     "for k in \"getReference\" \"g_form\" \"client script\" \"catalog client script\" \"synchronous\" \"GlideAjax\"; do csp craft search \"$k\" --output json | python3 -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']: print(h['name'],'|',h['description'][:150])\"; done | sort -u",
     "echo '{\"pick\": null, \"ranked\": []}' > answer.json"
    ],

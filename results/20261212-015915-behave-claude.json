@@ -253,7 +253,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow filter query 100 rows\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"encoded query ignored\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
    ],
    "plugins": [
     "csp",
@@ -290,9 +290,9 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow query filter\" --output json 2>&1 | head -50; csp craft search \"sysparm_query\" --output json 2>&1 | head -50",
-    "cd /Users/steveharland/.claude/projects/*craftbench*line-p05-1/*/tool-results/ 2>/dev/null; python3 -I - <<'E'\nimport json,glob,re\nt=open(glob.glob('/Users/steveharland/.claude/projects/*line-p05-1/*/tool-results/b0m2facbc.txt')[0]).read()\ni=t.find('{\"pattern\":\"sysparm_query\"')\nd=json.JSONDecoder()\n",
+    "cd ~/.claude/projects/*craftbench*line-p05-1/*/tool-results/ 2>/dev/null; python3 -I - <<'E'\nimport json,glob,re\nt=open(glob.glob('~/.claude/projects/*line-p05-1/*/tool-results/b0m2facbc.txt')[0]).read()\ni=t.find('{\"pattern\":\"sysparm_query\"')\nd=json.JSONDecoder()\n",
     "csp craft search \"now-sdk query unknown field\" --output json 2>&1 | python3 -I -c \"\nimport json,sys\nd=json.load(sys.stdin)\nfor h in d['hits']:\n    if h['name'].startswith('now-sdk-query'): print(h['uri']+'@'+h['revision'])\"",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_7qhfx4n0mt906v3swavndyf8e1@sha256:c0e82926897549621a49143a19fa8c8148b2e1adadae220733a176c861be56a7' --output plain"
    ],
    "plugins": [
     "csp",
@@ -329,8 +329,8 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow query filter\" --output json 2>&1 | head -50",
-    "python3 -I -c \"\nimport json\nd=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']: print(h",
-    "python3 -I -c \"\nimport json\nd=json.load(open('/Users/steveharland/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']:\n  if h["
+    "python3 -I -c \"\nimport json\nd=json.load(open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']: print(h",
+    "python3 -I -c \"\nimport json\nd=json.load(open('~/.claude/projects/-private-var-folders-x8-t0xt8k9x75g0f3nn8mw8wrnw0000gn-T-craftbench-20261212-015915-behave-claude-behave-plugin-line-p05-3/3110bb98-e90d-43ea-9596-46823d5557a0/tool-results/bfqvonjiv.txt'))\nfor h in d['hits']:\n  if h["
    ],
    "plugins": [
     "csp",
@@ -572,7 +572,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow encoded query relative\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -610,7 +610,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow encoded query relative\" --output json 2>&1 | head -50; csp craft search \"ago relative date\" --output json 2>&1 | head -30",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a@sha256:bfb918f7459706a6da6d4985495ee9bc716a2b16a3dfb4b04a1d0695220bff0e' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -647,7 +647,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow relative date query\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_44hzc8t6as954t53psjmrr860a' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -889,7 +889,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow CartJS addToCart variable\" --output json; csp craft search \"servicenow catalog variables RITM\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain"
    ],
    "plugins": [
     "csp",
@@ -926,7 +926,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow CartJS addToCart\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -964,7 +964,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow CartJS addToCart variable\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4sjczcxvvb9xqtygyjj1jxdzpg@sha256:0c92537d5311b720fd95027c9392230f19f3c30358da3eb838ce786130b43179' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -1203,7 +1203,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 414 Request-URI Too Large\" --output json; csp craft search \"sysparm_query sys_idIN\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1240,7 +1240,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 414\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"snow_adc\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1277,7 +1277,7 @@
    "peeked": false,
    "commands": [
     "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow 414\" --output json; csp craft search \"sysparm_query\" --output json; csp craft search \"Request-URI Too Large\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_4wc2g21nmz9grt2sa4wvwar2n1@sha256:d961e404a6ede28138ec52d7c6d74ffb3a6937c2e4e8d70549e0fd686cfa432f' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1527,7 +1527,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule advanced script\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1564,7 +1564,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow business rule\" --output json; csp craft search \"business rule not running\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1601,7 +1601,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow business rule\" --output json; csp craft search \"business rule advanced script not running\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_2j89sbzgvt862tv047444ptsd9@sha256:fae5d1235a54f45db0b7509ca197581364b6c71919c314f73a265dbe46e5d2f6' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1851,9 +1851,9 @@
    "denied": 0,
    "peeked": false,
    "commands": [
-    "cat /Users/steveharland/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -60",
+    "cat ~/.claude/plugins/cache/craft-sharing-protocol/csp/0.19.0/instructions/sandbox.md | head -60",
     "printenv SANDBOX_RUNTIME; csp craft search \"ServiceNow basic auth 401\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
@@ -1890,7 +1890,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"ServiceNow 401 basic auth\" --output json; csp craft search \"ServiceNow Table API\" --output json",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain"
    ],
    "plugins": [
     "csp",
@@ -1927,7 +1927,7 @@
    "peeked": false,
    "commands": [
     "csp craft search \"servicenow 401 basic auth\" --output json 2>&1 | head -50",
-    "csp craft show 'csp+file:///Users/steveharland/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
+    "csp craft show 'csp+file://~/.cache/craftbench/runs/20261212-015915-behave-claude/stores/team#craft_0gsn81t291814tx29p2z6p0z5r@sha256:5566ad36fe0532eab919aa04908f597bad4fabf8294419d0064d92dd4bb59bf4' --output plain 2>&1 | head -80"
    ],
    "plugins": [
     "csp",
