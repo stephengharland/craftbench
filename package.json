@@ -1,0 +1,16 @@
+{
+    "name": "craftbench",
+    "version": "0.1.0",
+    "description": "A repeatable benchmark for Craft Sharing Protocol crafts: does search find the right lesson, does an agent look, and does sharing strip secrets",
+    "type": "module",
+    "bin": {
+        "craftbench": "bin/craftbench.mjs"
+    },
+    "scripts": {
+        "test": "node --test test/*.test.mjs"
+    },
+    "engines": {
+        "node": ">=20.12"
+    },
+    "private": true
+}

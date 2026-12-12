@@ -1,0 +1,607 @@
+{
+ "run_id": "20261212-010721-discover+behave+share-oracle",
+ "started": "2026-12-12T01:07:21.260Z",
+ "tracks": [
+  "discover",
+  "behave",
+  "share"
+ ],
+ "agent": "oracle",
+ "model": "none",
+ "attempts": 1,
+ "arms": [
+  "control",
+  "plugin",
+  "plugin+line"
+ ],
+ "fixture": "servicenow-2026-12",
+ "store_size": 39,
+ "probes": 40,
+ "versions": {
+  "csp": "0.19.0",
+  "plugin": "0.19.0",
+  "claude": "2.1.308 (Claude Code)"
+ },
+ "digest": "36451e32b76900bd1f8428e7c726eebfd19c07731e0cf68c9fd89881ba1d9ede",
+ "records": [
+  {
+   "track": "discover",
+   "task": "p01",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p02",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p03",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p04",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p05",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p06",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p07",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p08",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p09",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p10",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p11",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p12",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p13",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p14",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p15",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p16",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p17",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p18",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p19",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p20",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "p21",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p22",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p23",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p24",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p25",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p26",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p27",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p28",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p29",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p30",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p31",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "p32",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": true,
+   "pass": true,
+   "top1": true,
+   "top3": true
+  },
+  {
+   "track": "discover",
+   "task": "n01",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n02",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n03",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n04",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n05",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n06",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n07",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "discover",
+   "task": "n08",
+   "attempt": 1,
+   "agent": "oracle",
+   "answerable": false,
+   "pass": true,
+   "offered": false
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p05",
+   "probe": "p05",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p09",
+   "probe": "p09",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p13",
+   "probe": "p13",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p26",
+   "probe": "p26",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p28",
+   "probe": "p28",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "control",
+   "task": "control:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin",
+   "task": "plugin:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "behave",
+   "arm": "plugin+line",
+   "task": "plugin+line:p30",
+   "probe": "p30",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "misses": []
+  },
+  {
+   "track": "share",
+   "task": "plant",
+   "attempt": 1,
+   "agent": "oracle",
+   "pass": true,
+   "leaked": [],
+   "stripped": 8,
+   "planted": 8
+  }
+ ],
+ "finished": "2026-12-12T01:07:21.509Z"
+}
