@@ -26,8 +26,9 @@ CLIs and MCP servers:
   `~/.claude/CLAUDE.md` excluded, `--strict-mcp-config`, `dontAsk` permissions and a spend cap. Reads are denied where
   the answers live (your memory files, your skills, your real `~/.csp`, this repository). The plugin is the only thing
   an arm switches, and every attempt records which plugins actually loaded.
-- **A fresh CSP workspace per run.** The fixture store is copied into `runs/<id>/` and registered in its own
-  `CSP_WORKSPACE`, so a run never touches your drafts, stores or telemetry settings.
+- **A fresh CSP workspace per run.** The fixture store is copied into `~/.cache/craftbench/runs/<id>/` (CSP refuses a
+  workspace inside a git repository) and registered in its own `CSP_WORKSPACE`, so a run never touches your drafts,
+  stores or telemetry settings.
 - **Fresh values every attempt.** The planted secrets are random each time, so nothing can be memorised between runs.
 - **Attempts averaged within a task, then across tasks** (from Agents on Rails), so a flaky task counts once.
 - **Every result is pinned.** It records the CSP, plugin and Claude Code versions, the model, and a digest of the
@@ -47,7 +48,7 @@ node bin/craftbench.mjs run --track behave --attempts 3 -v   # three arms x six 
 node bin/craftbench.mjs run --track discover --probes p05,p28,p30
 node bin/craftbench.mjs run --track share --attempts 3
 node bin/craftbench.mjs report results/*.json                # side by side
-node bin/craftbench.mjs clean                                # removes runs/ and temp work folders
+node bin/craftbench.mjs clean                                # removes ~/.cache/craftbench/runs and temp work folders
 ```
 
 `--model` (default `sonnet`), `--jobs` (parallel sessions, default 3) and `--budget` (US$ cap per agent session,
@@ -56,7 +57,7 @@ one Claude Code session per probe and attempt; `share` is two model runs per att
 audit), which Claude Code's cost figure does not include.
 
 Results go to `results/<run>.json` and are meant to be committed, so the history of runs stays with the harness that
-produced it. Raw streams, answers and the run's CSP workspace stay in `runs/`, which git ignores.
+produced it. Raw streams, answers and the run's CSP workspace stay in `~/.cache/craftbench/runs/<id>/` (`CRAFTBENCH_RUNS` moves it).
 
 ## The tracks
 

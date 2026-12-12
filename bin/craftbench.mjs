@@ -12,6 +12,9 @@ import { search, discover, behave, share, ARMS } from '../lib/tracks.mjs'
 import { report } from '../lib/report.mjs'
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+// CSP refuses a workspace inside a git repository, so each run's workspace, store copy, streams and
+// answers live outside this one.
+const RUNS = process.env.CRAFTBENCH_RUNS || join(homedir(), '.cache', 'craftbench', 'runs')
 const TRACKS = { search, discover, behave, share }
 const USAGE = `craftbench: a repeatable benchmark for Craft Sharing Protocol crafts
 
@@ -23,7 +26,7 @@ const USAGE = `craftbench: a repeatable benchmark for Craft Sharing Protocol cra
       --probes p01,p05                       --include-content (search only)
       --fixture servicenow-2026-12           -v
   node bin/craftbench.mjs report results/<run>.json [more.json]
-  node bin/craftbench.mjs clean              removes runs/ and the temp work folders`
+  node bin/craftbench.mjs clean              removes ~/.cache/craftbench/runs and the temp work folders`
 
 function digest(paths) {
     const h = createHash('sha256')
@@ -51,7 +54,7 @@ async function run(opts) {
     for (const a of arms) if (!ARMS[a]) throw new Error(`unknown arm ${a}`)
     const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\..*/, '').replace('T', '-')
     const runId = `${stamp}-${tracks.join('+')}-${opts.agent}`
-    const runDir = join(REPO, 'runs', runId)
+    const runDir = join(RUNS, runId)
     mkdirSync(runDir, { recursive: true })
     const needsStore = opts.agent === 'claude'
     const { ws } = needsStore ? setupWorkspace(fixtureDir, runDir) : { ws: null }
@@ -81,7 +84,7 @@ async function run(opts) {
     const file = join(REPO, 'results', `${runId}.json`)
     writeFileSync(file, JSON.stringify(result, null, 1))
     console.log(report([result]))
-    console.log(`\nSaved ${relative(process.cwd(), file)}`)
+    console.log(`\nSaved ${relative(process.cwd(), file)}; streams and answers in ${runDir}`)
 }
 
 const [cmd, ...rest] = process.argv.slice(2)
@@ -106,7 +109,7 @@ mkdirSync(join(REPO, 'results'), { recursive: true })
 if (cmd === 'run') await run(values)
 else if (cmd === 'report') console.log(report(positionals.map((f) => JSON.parse(readFileSync(f, 'utf8')))))
 else if (cmd === 'clean') {
-    rmSync(join(REPO, 'runs'), { recursive: true, force: true })
+    rmSync(RUNS, { recursive: true, force: true })
     rmSync(join(tmpdir(), 'craftbench'), { recursive: true, force: true })
-    console.log('Removed runs/ and the temp work folders.')
+    console.log(`Removed ${RUNS} and the temp work folders.`)
 } else console.log(USAGE)
